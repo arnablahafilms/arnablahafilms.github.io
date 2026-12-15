@@ -863,38 +863,38 @@
   ],
   "journey": [
     {
-      "when": "School",
+      "when": "2011-2013",
       "text": "Bhartiya Vidya Bhavan, Kolkata",
       "kind": "Education"
     },
     {
-      "when": "Graduation",
-      "text": "St. Xavier’s College, Kolkata — multimedia and animation; member of the working committee",
+      "when": "2013-2017",
+      "text": "St. Xavier’s College, Kolkata — Graduation in multimedia and animation; Working Committee Member of SXCSC",
       "kind": "Education"
     },
     {
-      "when": "Masters",
-      "text": "Cinematography, Satyajit Ray Film & Television Institute, Kolkata",
+      "when": "2017-2020",
+      "text": "Masters in Cinematography, Satyajit Ray Film & Television Institute, Kolkata",
       "kind": "Education"
     },
     {
       "when": "2018",
-      "text": "Nirrti — short film",
+      "text": "Nirrti — short film, Director & Screenwriter",
       "kind": "Film"
     },
     {
       "when": "2021",
-      "text": "Best Cinematography, The Himalayan Film Festival",
+      "text": "Best Cinematography, The Himalayan International Film Festival",
       "kind": "Award"
     },
     {
       "when": "2022",
-      "text": "The Horse from Heaven — cinematographer; India’s entry to the 95th Academy Awards",
+      "text": "The Horse from Heaven — India’s entry to the 95th Academy Awards",
       "kind": "Film"
     },
     {
       "when": "2022",
-      "text": "Ghunn (Termites) — cinematographer and co-producer",
+      "text": "Ghunn (Termites) — Cinematographer, Production Designer and co-producer",
       "kind": "Film"
     },
     {
@@ -904,13 +904,8 @@
     },
     {
       "when": "2023",
-      "text": "Calcutta ’99 — director of photography; Lullaby — art director",
-      "kind": "Film"
-    },
-    {
-      "when": "2023",
-      "text": "Top 75, Creative Minds of Tomorrow, IFFI Goa",
-      "kind": "Recognition"
+      "text": "Lullaby — Cinematographer & Production Designer",
+      "kind": "Short Film"
     },
     {
       "when": "2024",
@@ -919,38 +914,38 @@
     },
     {
       "when": "2025",
-      "text": "Academy of Fine Arts — director of photography, production designer, screenwriter",
-      "kind": "Film"
+      "text": "Academy of Fine Arts — Director of photography, Production designer, Screenwriter",
+      "kind": "Feature Film"
     },
     {
       "when": "2025",
-      "text": "The Strange Life of Dhrubo — Best Film, Kolkata International Film Festival",
+      "text": "The Strange Life of Dhrubo — Best Bengali Feature Film, Kolkata International Film Festival",
       "kind": "Award"
     },
     {
       "when": "2025",
-      "text": "CHANEL × BIFF Asian Film Academy, Busan — cinematography fellow",
+      "text": "CHANEL × BIFF Asian Film Academy, Busan — Cinematography Fellow",
       "kind": "Fellowship"
     },
     {
       "when": "2025",
-      "text": "Kyoto Filmmakers Lab, Japan — cinematography fellow",
+      "text": "Kyoto Filmmakers Lab, Japan — Cinematography Fellow",
       "kind": "Fellowship"
     },
     {
       "when": "2025",
-      "text": "VGIK International Film Festival, Moscow — Special Diploma Prize",
+      "text": "VGIK International Film Festival, Moscow — Special Diploma Prize & Best Cinematography",
       "kind": "Award"
     },
     {
-      "when": "Now",
+      "when": "2023",
       "text": "Tetris Studios — founder; advertising films and brand content",
-      "kind": "Studio"
+      "kind": "Production House"
     },
     {
-      "when": "Now",
-      "text": "Manchester — debut feature as writer and director, in development",
-      "kind": "Direction"
+      "when": "2026",
+      "text": "Manchester — debut feature as Director, in development",
+      "kind": "Feature Film"
     }
   ],
   "press": [
