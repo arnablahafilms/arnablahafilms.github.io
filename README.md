@@ -7,7 +7,21 @@ A plain static site hosted free on GitHub Pages:
 
 ---
 
-## Change pictures and text yourself (no coding)
+## Change a photo (easiest way)
+
+Bookmark **https://arnablahafilms.github.io/edit/** on your phone.
+
+**First time on a phone (about 2 minutes):** the page shows three steps. Tap **Open GitHub**, choose
+*Only select repositories* → `arnablahafilms.github.io`, tap **Generate token**, copy the key
+(it starts with `github_pat_`) and paste it into the page. The key stays on that phone only; don't share it.
+
+**Every time:** open the page → tap a section → tap the photo → **Choose new photo** → **Save to website**.
+The page shrinks the photo to the right size by itself, and the website updates in about a minute.
+If a photo is used in several places, you choose *Everywhere* or *Only here*.
+
+---
+
+## Change texts (and add or remove items)
 
 Bookmark **https://app.pagescms.org** on your phone or laptop.
 
@@ -22,7 +36,7 @@ Bookmark **https://app.pagescms.org** on your phone or laptop.
    1 Main texts and headings · 2 Opening frames · 3 Laurels · 4 Selected films · 5 Manchester ·
    6 Films · 7 Fellowships · 8 Honours · 9 Festivals · 10 About · 11 Commercial ·
    12 Frames gallery · 13 On set · 14 Journey · 15 Press · 16 Contact details.
-3. **To replace a picture:** tap it → **Upload** (or pick one already uploaded) → done.
+3. **To replace a picture:** use the photo page above instead; it is simpler and sizes the photo for you.
 4. **To change text:** tap in the box and type.
 5. **To add something** (a film, a press article, a photo): use the **+ Add** button under that list.
    **To remove:** use the item's menu (⋯) → Remove. **To reorder:** drag the item.

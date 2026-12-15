@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0b0a09">
+<title>Change photos · Arnab Laha</title>
+<link rel="icon" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a09;--ink:#ece6da;--soft:#cbc3b5;--mute:#8c8478;--acc:#a44a37;--line:rgba(236,230,218,.14);--panel:#151311;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;padding-top:max(16px,env(safe-area-inset-top));background:rgba(11,10,9,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wm{font:500 13px var(--sans);letter-spacing:.32em;text-decoration:none;white-space:nowrap}
+.cap{font:400 11px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+main{max-width:880px;margin:0 auto;padding:30px 20px 90px}
+h1{font:400 clamp(34px,8.5vw,54px)/1.06 var(--serif);margin:0 0 14px}
+h2{font:400 clamp(26px,6vw,34px)/1.12 var(--serif);margin:6px 0 18px}
+.lead{color:var(--soft);margin:0 0 30px;max-width:36em}
+.lead b,.note b{color:var(--ink);font-weight:400}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0 0 30px}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 48px;color:var(--soft)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-3px;width:32px;height:32px;border:1px solid rgba(236,230,218,.3);border-radius:50%;display:grid;place-items:center;font:400 19px/1 var(--serif);color:var(--ink)}
+.steps b{display:block;color:var(--ink);font-weight:400;margin-bottom:4px}
+.steps i{font-style:normal;color:var(--ink);border-bottom:1px solid rgba(236,230,218,.3)}
+.steps .btn{margin-top:14px}
+code{font:400 14px ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--panel);padding:1px 5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border:1px solid rgba(236,230,218,.42);border-radius:2px;background:none;color:var(--ink);font:400 13px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:#0b0a09;font-weight:500}
+.btn:disabled,.btn.off{opacity:.42;pointer-events:none}
+.wide{width:100%}
+label.fl{display:block;font:400 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+#key{display:block;width:100%;min-height:52px;margin:8px 0 14px;padding:12px 14px;background:var(--panel);border:1px solid rgba(236,230,218,.22);border-radius:2px;color:var(--ink);font:400 15px ui-monospace,Menlo,Consolas,monospace}
+#key:focus{outline:none;border-color:var(--ink)}
+.note{color:var(--mute);font-size:15px;margin:16px 0 0}
+.msg{min-height:1.5em;margin:14px 0 0;color:var(--soft)}
+.msg.err{color:#e59a86}.msg.ok{color:#b5d1a6}
+.busy::after{content:'';display:inline-block;width:1.2em;text-align:left;animation:dots 1.2s steps(4,end) infinite}
+@keyframes dots{0%{content:''}25%{content:'.'}50%{content:'..'}75%{content:'...'}}
+details.sec{border-top:1px solid var(--line)}
+details.sec:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;gap:14px;padding:18px 2px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+summary::-webkit-details-marker{display:none}
+.sn{flex:1;font:400 23px/1.2 var(--serif)}
+.sc{font-size:13px;color:var(--mute);white-space:nowrap}
+summary::after{content:'+';width:18px;text-align:center;font:300 24px/1 var(--sans);color:var(--mute)}
+details[open]>summary::after{content:'\2013'}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;padding:2px 0 26px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tile img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--panel)}
+.tile:active img{opacity:.75}
+.tl{display:block;padding:8px 1px 0;font-size:13px;line-height:1.35;color:var(--soft);overflow-wrap:anywhere}
+.tag{position:absolute;top:6px;left:6px;padding:3px 7px;background:rgba(11,10,9,.8);font-size:11px;letter-spacing:.04em;color:var(--ink)}
+.tag.new{background:var(--acc)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:40px;font-size:15px;color:var(--mute)}
+.linkbtn{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#sheet{position:fixed;inset:0;z-index:20;overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--bg)}
+.sh-in{max-width:780px;margin:0 auto;padding:0 20px 60px}
+.sh-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;padding-top:max(14px,env(safe-area-inset-top));background:var(--bg)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:4px}
+.cmp.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure{margin:0}
+figure img{display:block;width:100%;max-height:50vh;object-fit:contain;background:var(--panel)}
+figcaption{margin-top:8px}
+.info{color:var(--soft);font-size:15px;margin:16px 0 0}
+.info.warn{color:#e5b986}
+.scope{margin:20px 0 0;padding:0;border:0}
+.scope legend{padding:0;margin-bottom:10px;color:var(--soft);font-size:15px}
+.scope label{display:flex;align-items:flex-start;gap:12px;padding:14px;margin-bottom:8px;border:1px solid var(--line);cursor:pointer;font-size:15px;color:var(--soft)}
+.scope label b{display:block;color:var(--ink);font-weight:400}
+.scope input{margin:4px 0 0;accent-color:var(--acc);width:18px;height:18px;flex:none}
+.acts{display:flex;flex-direction:column;gap:10px;margin:24px 0 0}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));z-index:30;transform:translateX(-50%);width:calc(100% - 32px);max-width:520px;padding:14px 18px;background:var(--ink);color:#0b0a09;font-size:15px;line-height:1.4;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wm" href="../">ARNAB LAHA</a>
+  <span class="cap">Photo changer</span>
+</header>
+
+<main>
+  <p id="boot" class="msg busy">Loading</p>
+
+  <section id="connect" hidden>
+    <h1>Change the photos on your website</h1>
+    <p class="lead">First, a one-time set-up on this phone. It takes about two minutes, and after that you only tap and choose.</p>
+    <ol class="steps">
+      <li><b>Open GitHub to get your key.</b>Tap the button. GitHub opens with everything filled in. If it asks, sign in or confirm your password.<br>
+        <a id="getkey" class="btn" target="_blank" rel="noopener">Open GitHub</a></li>
+      <li><b>Pick your website, then tap Generate.</b>On that page, under <i>Repository access</i>, choose <i>Only select repositories</i> and pick <i>arnablahafilms.github.io</i>. Scroll to the bottom and tap <i>Generate token</i>, then confirm.</li>
+      <li><b>Copy the key and paste it here.</b>GitHub shows a long code starting with <code>github_pat_</code>. Copy it, come back to this page and paste it below.</li>
+    </ol>
+    <label class="fl" for="key">Your key</label>
+    <input id="key" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="github_pat_…">
+    <button id="connectBtn" class="btn solid wide" type="button">Connect this phone</button>
+    <p id="cmsg" class="msg" aria-live="polite"></p>
+    <p class="note">The key stays on this phone only. Anyone who has it could change your website, so don’t send it to anyone.</p>
+  </section>
+
+  <section id="list" hidden>
+    <h1>Your photos</h1>
+    <p class="lead">Tap a section, then tap the photo you want to change. Choose a new one from your gallery and tap <b>Save to website</b>. Your website updates by itself in about a minute.</p>
+    <div id="sections"></div>
+    <div class="foot">
+      <a href="../" target="_blank" rel="noopener">Open my website</a>
+      <a href="https://app.pagescms.org" target="_blank" rel="noopener">Change texts</a>
+      <button id="logout" class="linkbtn" type="button">Disconnect this phone</button>
+    </div>
+  </section>
+</main>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="s-title" hidden>
+  <div class="sh-in">
+    <div class="sh-top">
+      <span id="s-sec" class="cap"></span>
+      <button id="s-close" class="btn" type="button" style="min-height:42px;padding:0 16px">Close</button>
+    </div>
+    <h2 id="s-title"></h2>
+    <div id="s-cmp" class="cmp">
+      <figure><img id="s-old" alt="The photo on your website now"><figcaption class="cap">On your website now</figcaption></figure>
+      <figure id="s-newf" hidden><img id="s-new" alt="Your new photo"><figcaption class="cap">New photo</figcaption></figure>
+    </div>
+    <p id="s-uses" class="info"></p>
+    <p id="s-info" class="info" hidden></p>
+    <fieldset id="s-scope" class="scope" hidden>
+      <legend>This photo is used in more than one place. Where should the new one go?</legend>
+      <label><input type="radio" name="scope" value="all" checked><span><b id="s-all"></b>Every place that shows this photo changes together.</span></label>
+      <label><input type="radio" name="scope" value="one"><span><b>Only here</b>The other places keep the old photo.</span></label>
+    </fieldset>
+    <input id="s-file" class="vh" type="file" accept="image/*" tabindex="-1" aria-hidden="true">
+    <div class="acts">
+      <label id="s-pick" for="s-file" class="btn solid wide" tabindex="0">Choose new photo</label>
+      <button id="s-save" class="btn solid wide" type="button" hidden>Save to website</button>
+      <label id="s-again" for="s-file" class="btn wide" tabindex="0" hidden>Choose a different photo</label>
+      <button id="s-done" class="btn wide" type="button" hidden>Done</button>
+    </div>
+    <p id="s-status" class="msg" aria-live="polite"></p>
+  </div>
+</div>
+
+<div id="toast" role="status" hidden></div>
+
+<script>
+(()=>{
+'use strict';
+const OWNER='arnablahafilms', REPO='arnablahafilms.github.io', BRANCH='main', API='https://api.github.com';
+const RAW=`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
+const STORE='al-photo-key';
+const KEEP=new Set(['img/og.jpg','img/portrait.webp']); // also used directly by the home page code
+const TOKEN_URL='https://github.com/settings/personal-access-tokens/new?'+new URLSearchParams({name:'Website photo changer',description:'Lets arnablahafilms.github.io/edit change the photos on the website.',target_name:OWNER,expires_in:'none',contents:'write'});
+const IMG=/^\/?img\/[^\s"'<>?#]+\.(webp|jpe?g|png|gif|avif)$/i;
+const $=s=>document.querySelector(s);
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const rp=p=>`/repos/${OWNER}/${REPO}${p}`;
+const clean=p=>String(p).trim().replace(/^\/+/,'');
+let mem='';
+const store={get(){try{return localStorage.getItem(STORE)||mem}catch(e){return mem}},set(v){mem=v;try{localStorage.setItem(STORE,v)}catch(e){}},del(){mem='';try{localStorage.removeItem(STORE)}catch(e){}}};
+let key=store.get();
+const S={data:null,slots:[],open:new Set(),fresh:new Map()}; // fresh: new path -> local preview while the site rebuilds
+
+/* ---------- GitHub ---------- */
+function userErr(m){const e=new Error(m);e.user=m;return e}
+async function gh(path,o={}){
+  let r;
+  const h={'Accept':'application/vnd.github+json','Authorization':'Bearer '+key};
+  if(o.body)h['Content-Type']='application/json';
+  try{r=await fetch(API+path,{method:o.method||'GET',headers:h,body:o.body?JSON.stringify(o.body):undefined,cache:'no-store'})}
+  catch(e){const x=new Error('network');x.status=0;throw x}
+  if(!r.ok){const x=new Error('GitHub '+r.status);x.status=r.status;try{x.data=await r.json()}catch(e){}throw x}
+  return r.status===204?null:r.json();
+}
+const fromB64=s=>new TextDecoder().decode(Uint8Array.from(atob(String(s).replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const blobB64=b=>new Promise((res,rej)=>{const f=new FileReader();f.onload=()=>res(String(f.result).split(',')[1]||'');f.onerror=()=>rej(f.error);f.readAsDataURL(b)});
+async function readSite(head){
+  const f=await gh(rp(`/contents/content/site.json?ref=${head}`));
+  const text=fromB64(f.content);
+  return {text,data:JSON.parse(text)};
+}
+function human(e){
+  if(e&&e.user)return e.user;
+  const s=e&&e.status;
+  if(s===0)return 'No internet connection. Check your connection and try again.';
+  if(s===401)return 'GitHub no longer accepts your key (it may have been deleted). Tap “Disconnect this phone” at the bottom of the photo list and connect again with a new key.';
+  if(s===403||s===404)return 'Your key isn’t allowed to change the website. Tap “Disconnect this phone” at the bottom of the photo list and make a new key. On GitHub, pick your website under “Only select repositories”.';
+  if(s===409||s===422)return 'GitHub was busy with another change. Wait a few seconds and tap Save again.';
+  if(s>=500)return 'GitHub is having trouble right now. Please try again in a few minutes.';
+  if(e instanceof SyntaxError)return 'The website’s text file has a mistake in it, so photos can’t be changed right now. Ask Claude to look at it.';
+  return 'Something went wrong. Please try again.';
+}
+
+/* ---------- where each photo is used ---------- */
+function describe(d,ptr,value){
+  const [top,a,b,c]=ptr;
+  const parent=ptr.slice(0,-1).reduce((o,k)=>o==null?o:o[k],d);
+  const cap=parent&&typeof parent==='object'&&!Array.isArray(parent)&&typeof parent.caption==='string'?parent.caption.trim():'';
+  let sec,label,kind='photo';
+  if(top==='hero'){sec='Home page · opening pictures';label=cap||`Picture ${a+1}`;kind='still'}
+  else if(top==='films'){const f=(d.films||[])[a]||{};sec='Film · '+(f.title||`Film ${a+1}`);
+    if(b==='hero'){label='Main picture, top of the film page';kind='still'}
+    else if(b==='poster')label='Poster';
+    else if(b==='stills'){label=`Still ${c+1}`;kind='still'}
+    else if(b==='onset')label=cap||`Behind the scenes ${c+1}`;
+    else label=cap||String(b)}
+  else if(top==='fellowships'){const f=(d.fellowships||[])[a]||{};sec='Fellowship · '+(f.place||f.title||`${a+1}`);label=cap||`Photo ${(typeof c==='number'?c:0)+1}`}
+  else if(top==='about'){sec='About';label=a==='portrait'?'Your portrait':(cap||String(a))}
+  else if(top==='commercial'){sec='Advertising';label=cap||`Photo ${(typeof b==='number'?b:0)+1}`}
+  else if(top==='frames'){sec='Frames · stills gallery';label=cap||`Frame ${a+1}`;kind='still'}
+  else if(top==='onset'){sec='On set & at festivals';label=cap||`Photo ${a+1}`}
+  else{sec=String(top).replace(/_/g,' ');sec=sec[0].toUpperCase()+sec.slice(1);label=cap||ptr.slice(1).join(' · ')}
+  return {ptr,value:clean(value),sec,label,kind};
+}
+function findSlots(d){
+  const out=[],order=['hero','films','fellowships','about','commercial','frames','onset'];
+  const rec=(o,ptr)=>{
+    if(Array.isArray(o))o.forEach((v,i)=>rec(v,ptr.concat(i)));
+    else if(o&&typeof o==='object')Object.keys(o).forEach(k=>rec(o[k],ptr.concat(k)));
+    else if(typeof o==='string'&&IMG.test(o.trim()))out.push(describe(d,ptr,o));
+  };
+  if(d&&typeof d==='object')order.concat(Object.keys(d).filter(k=>!order.includes(k))).forEach(k=>{if(k in d)rec(d[k],[k])});
+  return out;
+}
+const samePtr=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
+const setAt=(o,ptr,v)=>{ptr.slice(0,-1).reduce((x,k)=>x[k],o)[ptr[ptr.length-1]]=v};
+const usesOf=v=>S.slots.filter(s=>s.value===v);
+const where=s=>s.sec+' — '+s.label;
+
+/* ---------- list ---------- */
+function thumb(path,lazy){
+  const img=new Image();
+  if(lazy)img.loading='lazy';
+  img.decoding='async';img.alt='';
+  const local=S.fresh.get(path);
+  img.src=local||'../'+path;
+  if(!local)img.onerror=()=>{img.onerror=null;img.src=RAW+path};
+  return img;
+}
+function render(){
+  const box=$('#sections');box.textContent='';
+  const groups=new Map();
+  S.slots.forEach(s=>{if(!groups.has(s.sec))groups.set(s.sec,[]);groups.get(s.sec).push(s)});
+  if(!groups.size){box.append(el('p','lead','No photos were found in the website’s text file.'));return}
+  groups.forEach((arr,name)=>{
+    const det=el('details','sec');det.open=S.open.has(name);
+    det.addEventListener('toggle',()=>{det.open?S.open.add(name):S.open.delete(name)});
+    const sum=el('summary');sum.append(el('span','sn',name),el('span','sc',arr.length+(arr.length>1?' photos':' photo')));
+    const grid=el('div','grid');
+    arr.forEach(s=>{
+      const b=el('button','tile');b.type='button';
+      b.append(thumb(s.value,true),el('span','tl',s.label));
+      const n=usesOf(s.value).length;
+      if(S.fresh.has(s.value))b.append(el('span','tag new','Just changed'));
+      else if(n>1)b.append(el('span','tag',`Used in ${n} places`));
+      b.addEventListener('click',()=>openSheet(s));
+      grid.append(b);
+    });
+    det.append(sum,grid);box.append(det);
+  });
+}
+
+/* ---------- photo preparation ---------- */
+const toBlob=(c,t,q)=>new Promise(r=>{try{c.toBlob(b=>r(b),t,q)}catch(e){r(null)}});
+async function prepare(file,kind){
+  if(!file)throw userErr('No photo was chosen.');
+  if(file.size>80*1024*1024)throw userErr('This file is too big. Please choose a photo, not a video.');
+  if(file.type&&!/^image\//.test(file.type))throw userErr('That file is not a photo. Please choose a JPG or PNG photo.');
+  const src=URL.createObjectURL(file);
+  try{
+    const img=new Image();img.src=src;
+    try{await img.decode()}catch(e){throw userErr('This photo can’t be opened here. Please choose a JPG or PNG photo (on iPhone, pick it from Photos).')}
+    const w=img.naturalWidth,h=img.naturalHeight;
+    if(!w||!h)throw userErr('This photo can’t be opened here. Please choose another one.');
+    const max=kind==='still'?2560:2000,sc=Math.min(1,max/Math.max(w,h));
+    const tw=Math.max(1,Math.round(w*sc)),th=Math.max(1,Math.round(h*sc));
+    const c=document.createElement('canvas');c.width=tw;c.height=th;
+    const x=c.getContext('2d');x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';
+    x.fillStyle='#0b0a09';x.fillRect(0,0,tw,th);x.drawImage(img,0,0,tw,th);
+    let blob=await toBlob(c,'image/webp',.86),ext='webp';
+    if(!blob||blob.type!=='image/webp'){blob=await toBlob(c,'image/jpeg',.88);ext='jpg'}
+    c.width=c.height=0;
+    if(!blob||!blob.size)throw userErr('This photo couldn’t be prepared. Please try another one.');
+    return {blob,ext,w:tw,h:th,srcW:w,srcH:h,url:URL.createObjectURL(blob)};
+  }finally{URL.revokeObjectURL(src)}
+}
+
+/* ---------- save: one commit with the new photo and the updated text file ---------- */
+async function commitPhoto(slot,prep,scope,step){
+  step('Uploading your photo');
+  const blob=await gh(rp('/git/blobs'),{method:'POST',body:{content:await blobB64(prep.blob),encoding:'base64'}});
+  for(let attempt=0;;attempt++){
+    step('Updating your website');
+    const head=(await gh(rp(`/git/ref/heads/${BRANCH}`))).object.sha;
+    const base=(await gh(rp(`/git/commits/${head}`))).tree.sha;
+    const {text,data}=await readSite(head);
+    const old=slot.value, fresh=findSlots(data);
+    const targets=scope==='all'?fresh.filter(s=>s.value===old):fresh.filter(s=>s.value===old&&samePtr(s.ptr,slot.ptr));
+    if(!targets.length)throw userErr('This photo was changed somewhere else a moment ago. Close this, pull down to reload the page, and try again.');
+    const dir=old.includes('/')?old.replace(/[^/]+$/,''):'img/';
+    const stem=old.split('/').pop().replace(/\.[^.]+$/,'').replace(/-v[0-9a-z]{6,12}$/,'').toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'')||'photo';
+    const path=`${dir}${stem}-v${Date.now().toString(36)}.${prep.ext}`;
+    targets.forEach(t=>setAt(data,t.ptr,path));
+    const json=JSON.stringify(data,null,2)+(text.endsWith('\n')?'\n':'');
+    const tree=[{path,mode:'100644',type:'blob',sha:blob.sha},{path:'content/site.json',mode:'100644',type:'blob',content:json}];
+    // tidy up: remove the old file if nothing uses it any more (it stays in GitHub's history)
+    if(old.startsWith('img/')&&!KEEP.has(old)&&!findSlots(data).some(s=>s.value===old)){
+      try{const ls=await gh(rp(`/contents/${dir.replace(/\/$/,'')}?ref=${head}`));if(Array.isArray(ls)&&ls.some(f=>f.path===old))tree.push({path:old,mode:'100644',type:'blob',sha:null})}catch(e){}
+    }
+    const t=await gh(rp('/git/trees'),{method:'POST',body:{base_tree:base,tree}});
+    const where1=targets.length>1?`${slot.label} (${targets.length} places)`:`${slot.sec} — ${slot.label}`;
+    const c=await gh(rp('/git/commits'),{method:'POST',body:{message:'Change photo: '+where1,tree:t.sha,parents:[head]}});
+    try{await gh(rp(`/git/refs/heads/${BRANCH}`),{method:'PATCH',body:{sha:c.sha,force:false}})}
+    catch(e){if((e.status===422||e.status===409)&&attempt<2){await sleep(1500);continue}throw e}
+    return {path,data,count:targets.length};
+  }
+}
+async function waitLive(path){
+  const t0=Date.now();
+  while(Date.now()-t0<8*60e3){
+    await sleep(6000);
+    try{const r=await fetch('../content/site.json?check='+Date.now(),{cache:'no-store'});if(r.ok&&(await r.text()).includes(path))return true}catch(e){}
+  }
+  return false;
+}
+
+/* ---------- photo screen ---------- */
+let cur=null,prep=null,saving=false,sheetOpen=false;
+function status(t,cls){const m=$('#s-status');m.className='msg'+(cls?' '+cls:'');m.textContent=t||''}
+function showPicked(on){
+  $('#s-newf').hidden=!on;$('#s-cmp').classList.toggle('two',on);
+  $('#s-pick').hidden=on;$('#s-save').hidden=!on;$('#s-again').hidden=!on;$('#s-done').hidden=true;
+  const n=usesOf(cur.value).length;$('#s-scope').hidden=!(on&&n>1);
+  if(!on)$('#s-info').hidden=true;
+}
+function openSheet(s){
+  cur=s;prep=null;
+  $('#s-sec').textContent=s.sec;$('#s-title').textContent=s.label;
+  const old=$('#s-old'),local=S.fresh.get(s.value);old.onerror=null;old.removeAttribute('src');
+  if(!local)old.onerror=()=>{old.onerror=null;old.src=RAW+s.value};
+  old.src=local||'../'+s.value;
+  const others=usesOf(s.value).filter(x=>!samePtr(x.ptr,s.ptr));
+  $('#s-uses').textContent=others.length?'This photo also appears in: '+others.map(where).join('; ')+'.':'';
+  $('#s-uses').hidden=!others.length;
+  $('#s-all').textContent=`Everywhere (${others.length+1} places)`;
+  document.querySelector('input[name=scope][value=all]').checked=true;
+  $('#s-file').value='';showPicked(false);status('');
+  [$('#s-save'),$('#s-close')].forEach(b=>b.disabled=false);[$('#s-pick'),$('#s-again')].forEach(l=>l.classList.remove('off'));
+  $('#sheet').hidden=false;$('#sheet').scrollTop=0;document.body.style.overflow='hidden';
+  if(!sheetOpen){sheetOpen=true;try{history.pushState({photo:1},'')}catch(e){}}
+}
+function closeSheet(fromBack){
+  if(!sheetOpen)return;
+  sheetOpen=false;$('#sheet').hidden=true;document.body.style.overflow='';
+  if(prep&&!saving&&!S.fresh.has(prep.path||''))URL.revokeObjectURL(prep.url);
+  if(!fromBack&&history.state&&history.state.photo){try{history.back()}catch(e){}}
+}
+addEventListener('popstate',()=>{if(sheetOpen)closeSheet(true)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&sheetOpen&&!saving)closeSheet()});
+$('#s-close').addEventListener('click',()=>closeSheet());
+$('#s-done').addEventListener('click',()=>closeSheet());
+[$('#s-pick'),$('#s-again')].forEach(l=>l.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('#s-file').click()}}));
+$('#s-file').addEventListener('change',async e=>{
+  const file=e.target.files&&e.target.files[0];if(!file)return;
+  status('Getting your photo ready','busy');$('#s-pick').classList.add('off');
+  try{
+    const p=await prepare(file,cur.kind);
+    if(prep)URL.revokeObjectURL(prep.url);prep=p;
+    $('#s-new').src=p.url;showPicked(true);
+    const info=$('#s-info'),o=$('#s-old'),long=Math.max(p.srcW,p.srcH),need=cur.kind==='still'?1800:1200;
+    const notes=[];
+    if(long<need)notes.push('This photo is quite small, so it may look soft on big screens. A larger original will look sharper.');
+    if(o.naturalWidth&&o.naturalHeight&&(o.naturalWidth>o.naturalHeight)!==(p.w>p.h)&&Math.abs(p.w-p.h)>p.w*.08)
+      notes.push(o.naturalWidth>o.naturalHeight?'The photo here now is wide and your new one is tall, so the website may cut off its top and bottom.':'The photo here now is tall and your new one is wide, so the website may cut off its sides.');
+    info.textContent=notes.length?notes.join(' '):'Looks good. Tap Save to website to put it on your site.';
+    info.className='info'+(notes.length?' warn':'');info.hidden=false;
+    status('');
+  }catch(err){status(human(err),'err')}
+  finally{$('#s-pick').classList.remove('off');e.target.value=''}
+});
+$('#s-save').addEventListener('click',async()=>{
+  if(!prep||saving)return;
+  saving=true;const slot=cur,p=prep,scope=(document.querySelector('input[name=scope]:checked')||{}).value||'all';
+  [$('#s-save'),$('#s-close')].forEach(b=>b.disabled=true);$('#s-again').classList.add('off');
+  try{
+    const r=await commitPhoto(slot,p,scope,t=>status(t,'busy'));
+    p.path=r.path;S.fresh.set(r.path,p.url);S.data=r.data;S.slots=findSlots(r.data);render();
+    $('#s-save').hidden=true;$('#s-again').hidden=true;$('#s-scope').hidden=true;$('#s-info').hidden=true;$('#s-done').hidden=false;$('#s-close').disabled=false;
+    const msg=r.count>1?`Saved in ${r.count} places ✓ Your website will show the new photo in about a minute.`:'Saved ✓ Your website will show the new photo in about a minute.';
+    if(sheetOpen&&cur===slot)status(msg,'ok');else toast(msg);
+    saving=false;
+    waitLive(r.path).then(ok=>{if(!ok)return;const m='Your new photo is live on the website now ✓';if(sheetOpen&&cur===slot)status(m,'ok');else toast(m)});
+  }catch(err){
+    saving=false;[$('#s-save'),$('#s-close')].forEach(b=>b.disabled=false);$('#s-again').classList.remove('off');
+    if(sheetOpen&&cur===slot)status(human(err),'err');else toast(human(err));
+  }
+});
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,7000)}
+
+/* ---------- connect ---------- */
+$('#getkey').href=TOKEN_URL;
+function cmsg(t,cls){const m=$('#cmsg');m.className='msg'+(cls?' '+cls:'');m.textContent=t}
+$('#connectBtn').addEventListener('click',async()=>{
+  const v=$('#key').value.trim().replace(/\s+/g,'');
+  if(!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v))return cmsg('That doesn’t look like the key. It is a long code that starts with github_pat_. Copy it again from GitHub and paste it here.','err');
+  const btn=$('#connectBtn');btn.disabled=true;cmsg('Checking your key','busy');key=v;
+  try{
+    await gh(rp(''));
+    await gh(rp('/git/blobs'),{method:'POST',body:{content:'photo changer check',encoding:'utf-8'}});
+  }catch(e){
+    key='';btn.disabled=false;
+    if(e.status===401)return cmsg('GitHub didn’t accept this key. Copy it again carefully, or make a new one with the Open GitHub button.','err');
+    if(e.status===403||e.status===404)return cmsg('This key can’t make changes yet. Make a new one with the Open GitHub button. Under “Repository access”, choose “Only select repositories” and pick arnablahafilms.github.io. Under “Permissions”, Contents should say “Read and write”.','err');
+    return cmsg(human(e),'err');
+  }
+  store.set(v);$('#key').value='';cmsg('');btn.disabled=false;start();
+});
+$('#key').addEventListener('keydown',e=>{if(e.key==='Enter')$('#connectBtn').click()});
+$('#logout').addEventListener('click',()=>{if(!confirm('Disconnect this phone? You will need a key again to change photos here.'))return;store.del();key='';S.data=null;$('#list').hidden=true;$('#connect').hidden=false;scrollTo(0,0)});
+
+async function start(){
+  $('#connect').hidden=true;$('#list').hidden=true;
+  if(!key){$('#boot').hidden=true;$('#connect').hidden=false;return}
+  const boot=$('#boot');boot.hidden=false;boot.className='msg busy';boot.textContent='Loading your photos';
+  try{
+    const head=(await gh(rp(`/git/ref/heads/${BRANCH}`))).object.sha;
+    const {data}=await readSite(head);
+    S.data=data;S.slots=findSlots(data);
+    if(!S.open.size&&S.slots.length)S.open.add(S.slots[0].sec);
+    render();boot.hidden=true;$('#list').hidden=false;
+  }catch(e){
+    if(e.status===401||e.status===403){store.del();key='';boot.hidden=true;$('#connect').hidden=false;cmsg('Your saved key no longer works. Please connect again with a new key.','err');return}
+    boot.className='msg err';boot.textContent=human(e)+' ';
+    const again=el('button','linkbtn','Try again');again.type='button';again.onclick=start;boot.append(again);
+  }
+}
+start();
+})();
+</script>
+</body>
+</html>
