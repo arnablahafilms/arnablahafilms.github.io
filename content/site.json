@@ -1,10 +1,10 @@
 {
   "text": {
-    "roles": "Filmmaker · Director · Cinematographer · Screenwriter",
-    "location": "Kolkata, India",
+    "roles": "Director · Cinematographer · Screenwriter",
+    "location": "Kolkata & Mumbai, India",
     "showreel": "https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view",
     "statement": "I see cinema as a language of images, silences and human experiences.",
-    "intro": "Arnab Laha is a filmmaker from Kolkata, working across cinematography, direction, screenwriting and production design. Trained at the Satyajit Ray Film & Television Institute, he photographed *The Horse from Heaven*, India’s entry to the 95th Academy Awards. In 2025 he was a cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan and at the Kyoto Filmmakers Lab. He is now developing *Manchester*, his first feature as director.",
+    "intro": "Arnab Laha is a filmmaker from India, working across cinematography, direction, screenwriting and production design. Trained at the Satyajit Ray Film &amp; Television Institute, he photographed *The Horse from Heaven*, India’s entry to the 95th Academy Awards. In 2025 he was a cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan, Korea and at the Kyoto Filmmakers Lab, Japan. He is now developing *Manchester*, his first feature as director.",
     "films_label": "Selected work",
     "films_title": "Six films",
     "filmography_label": "Complete works",
@@ -16,10 +16,10 @@
     "frames_title": "Frames",
     "frames_intro": "Stills from the films, 2022 to 2025. Select any frame to see it full screen.",
     "onset_label": "On set & at festivals",
-    "onset_text": "Alongside cinema, Arnab paints, draws and photographs; his portrait painting is known for its realism.",
+    "onset_text": "Alongside cinema, Arnab designs, paints, draws and photographs; his portrait painting is known for its realism.",
     "journey_label": "Experience & education",
     "journey_title": "Journey",
-    "journey_text": "From a Kolkata school to film school, festivals and fellowships across Asia and Europe.",
+    "journey_text": "From a film school to festivals and fellowships across Asia and Europe.",
     "press_label": "Press & media",
     "press_title": "In print",
     "press_intro": "Interviews, announcements and festival listings. For the press kit, write to [arnablaha.fr@gmail.com](mailto:arnablaha.fr@gmail.com).",
@@ -92,8 +92,8 @@
   },
   "films": [
     {
-      "slug": "manchester",
       "title": "Manchester",
+      "slug": "manchester",
       "status": "In development",
       "format": "Feature film",
       "roles": [
@@ -108,8 +108,8 @@
       "link": "#debut"
     },
     {
-      "slug": "andharani-ma",
       "title": "Andharani Ma",
+      "slug": "andharani-ma",
       "year": "2026",
       "format": "Feature film",
       "roles": [
@@ -123,8 +123,8 @@
       "list_only": true
     },
     {
-      "slug": "colored-sweets",
       "title": "Colored Sweets",
+      "slug": "colored-sweets",
       "year": "2026",
       "format": "Feature film",
       "roles": [
@@ -133,14 +133,15 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "watch": {
         "label": "Watch the promo",
         "url": "https://vimeo.com/950520385/ab8bbc5e4d"
       }
     },
     {
-      "slug": "goodbye-venice",
       "title": "Goodbye Venice",
+      "slug": "goodbye-venice",
       "status": "Coming soon",
       "format": "Film",
       "roles": [
@@ -149,14 +150,15 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "director": "Nilanjan Mukherjee",
       "production": "Queentales Studios · Cinenic Studios",
       "lead": "A musical from Queentales Studios and Cinenic Studios, directed by Nilanjan Mukherjee.",
       "poster": "img/po-goodbye-venice.webp"
     },
     {
-      "slug": "searching-for-the-grandpa",
       "title": "Searching for the Grandpa",
+      "slug": "searching-for-the-grandpa",
       "year": "2025",
       "format": "Short film",
       "roles": [
@@ -168,6 +170,7 @@
         "scr",
         "intl"
       ],
+      "list_only": false,
       "place": "Kashmir · Syrian collaboration",
       "badge": "Special Diploma — VGIK International Film Festival, Moscow",
       "lead": "Children, shepherds and stone houses held against the scale of the Kashmir mountains — a Syrian collaboration that Arnab wrote and photographed.",
@@ -199,8 +202,8 @@
       ]
     },
     {
-      "slug": "saranghae",
       "title": "Saranghae",
+      "slug": "saranghae",
       "year": "2025",
       "format": "Short film",
       "roles": [
@@ -210,6 +213,7 @@
         "cin",
         "intl"
       ],
+      "list_only": false,
       "production": "CHANEL × BIFF Asian Film Academy 2025",
       "mentor": "Kim Jee-woon",
       "place": "Busan, South Korea",
@@ -242,8 +246,8 @@
       ]
     },
     {
-      "slug": "destiny",
       "title": "Destiny",
+      "slug": "destiny",
       "alt": "宿命 · Sadame",
       "year": "2025",
       "format": "Short film",
@@ -254,6 +258,7 @@
         "cin",
         "intl"
       ],
+      "list_only": false,
       "place": "Japan · Japanese collaboration",
       "badge": "A Japanese collaboration",
       "lead": "A Japanese period piece: paper screens, lamplight, kimono and the long patience of interiors.",
@@ -271,8 +276,8 @@
       ]
     },
     {
-      "slug": "iko",
       "title": "IKŌ",
+      "slug": "iko",
       "year": "2025",
       "format": "Lab project",
       "roles": [
@@ -282,6 +287,7 @@
         "cin",
         "intl"
       ],
+      "list_only": false,
       "production": "Kyoto Filmmakers Lab 2025",
       "place": "Kyoto, Japan",
       "lead": "Arnab’s cinematography fellowship project at the Kyoto Filmmakers Lab 2025.",
@@ -295,8 +301,8 @@
       ]
     },
     {
-      "slug": "academy-of-fine-arts",
       "title": "Academy of Fine Arts",
+      "slug": "academy-of-fine-arts",
       "year": "2025",
       "format": "Feature film",
       "roles": [
@@ -309,6 +315,7 @@
         "scr",
         "pd"
       ],
+      "list_only": false,
       "badge": "Director of photography, production designer and co-writer",
       "lead": "A feature made in tribute to Quentin Tarantino, its world drawn in the bold colours of a comic-book poster.",
       "notes": "Arnab built the film’s look on complementary colour — reds set against greens — and shaped it from three sides: as director of photography, production designer and co-writer of the screenplay.",
@@ -334,8 +341,8 @@
       ]
     },
     {
-      "slug": "the-strange-life-of-dhrubo",
       "title": "The Strange Life of Dhrubo",
+      "slug": "the-strange-life-of-dhrubo",
       "year": "2025",
       "format": "Feature film",
       "roles": [
@@ -344,6 +351,7 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "laurels": [
         {
           "top": "Best Film",
@@ -353,8 +361,8 @@
       ]
     },
     {
-      "slug": "calcutta-99",
       "title": "Calcutta ’99",
+      "slug": "calcutta-99",
       "year": "2023",
       "format": "Film",
       "roles": [
@@ -363,14 +371,15 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "director": "Jayabrata Das",
       "production": "Pramod Films · Queentales Entertainment · Cinenic",
       "lead": "A crime thriller about the year a city’s fate changed. Arnab developed the story with director Jayabrata Das during the pandemic, then photographed it.",
       "poster": "img/po-calcutta99.webp"
     },
     {
-      "slug": "lullaby",
       "title": "Lullaby",
+      "slug": "lullaby",
       "year": "2023",
       "format": "Short film",
       "roles": [
@@ -379,6 +388,7 @@
       "cats": [
         "pd"
       ],
+      "list_only": false,
       "director": "Imamul Baker Apolo",
       "production": "Satyajit Ray Film & Television Institute",
       "lead": "A Satyajit Ray Film & Television Institute short directed by Imamul Baker Apolo, with Arnab as art director.",
@@ -389,8 +399,8 @@
       "poster": "img/po-lullaby.webp"
     },
     {
-      "slug": "the-horse-from-heaven",
       "title": "The Horse from Heaven",
+      "slug": "the-horse-from-heaven",
       "alt": "Mur Ghurar Duronto Goti",
       "year": "2022",
       "format": "Short film",
@@ -400,6 +410,7 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "director": "Maharshi Tuhin Kashyap",
       "production": "Satyajit Ray Film & Television Institute",
       "place": "Assamese · India",
@@ -443,8 +454,8 @@
       ]
     },
     {
-      "slug": "ghunn",
       "title": "Ghunn",
+      "slug": "ghunn",
       "alt": "Termites",
       "year": "2022",
       "format": "Short film",
@@ -455,6 +466,7 @@
       "cats": [
         "cin"
       ],
+      "list_only": false,
       "badge": "Cinematographer and co-producer",
       "lead": "A short film of decaying rooms and green half-light.",
       "watch": {
@@ -471,25 +483,23 @@
       ]
     },
     {
-      "slug": "nirrti",
       "title": "Nirrti",
+      "slug": "nirrti",
       "year": "2018",
       "format": "Short film",
-      "roles": [],
-      "cats": [],
-      "list_only": true
+      "list_only": true,
+      "cats": []
     },
     {
-      "slug": "aaduri",
       "title": "Aaduri",
+      "slug": "aaduri",
       "format": "Feature film",
-      "roles": [],
-      "cats": [],
-      "list_only": true
+      "list_only": true,
+      "cats": []
     },
     {
-      "slug": "puma",
       "title": "Puma",
+      "slug": "puma",
       "format": "Advertising film",
       "roles": [
         "Tetris Studios"
@@ -501,8 +511,8 @@
       "link": "https://youtu.be/6Twmltjg5Ks"
     },
     {
-      "slug": "khadims",
       "title": "Khadim’s",
+      "slug": "khadims",
       "format": "Advertising film",
       "roles": [
         "Tetris Studios"
@@ -521,7 +531,6 @@
       "tag": "Cinematography fellow",
       "title": "CHANEL × BIFF Asian Film Academy",
       "text": "One of 24 fellows chosen from across Asia, and one of eight cinematographers, for the academy held alongside the 30th Busan International Film Festival — and the only Indian cinematography fellow. Under the mentorship of Kim Jee-woon (*A Bittersweet Life*, *I Saw the Devil*, *The Good, the Bad, the Weird*), Arnab photographed the Korean short [Saranghae](#saranghae) with an Iranian director: several languages, cultures and traditions of filmmaking in a single film.",
-      "lineage": [],
       "facts": [
         {
           "label": "Mentor",
@@ -577,8 +586,7 @@
           "label": "Cohort",
           "value": "Fourteen countries, from Mozambique to Lithuania"
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "place": "Moscow",
@@ -586,7 +594,6 @@
       "tag": "Special Diploma Prize",
       "title": "VGIK International Film Festival",
       "text": "Arnab represented India at the festival of VGIK — the world’s oldest film school, the institution of Tarkovsky, Eisenstein and Kuleshov. [Searching for the Grandpa](#searching-for-the-grandpa), which he wrote and photographed in Kashmir, competed against films from 56 countries and received the Special Diploma Prize.",
-      "lineage": [],
       "facts": [
         {
           "label": "Film",
@@ -613,20 +620,14 @@
       "when": "India · 2023",
       "tag": "Creative Minds of Tomorrow",
       "title": "International Film Festival of India",
-      "text": "Selected among the top 75 young creatives at IFFI’s Creative Minds of Tomorrow, recognised for graphic design — the same eye for composition that runs through his painting and production design.",
-      "lineage": [],
-      "facts": [],
-      "photos": []
+      "text": "Selected among the top 75 young creatives at IFFI’s Creative Minds of Tomorrow, recognised for graphic design — the same eye for composition that runs through his painting and production design."
     },
     {
       "place": "The Academy",
       "when": "2022 – 23",
       "tag": "India’s entry · Live Action Short",
       "title": "95th Academy Awards",
-      "text": "[The Horse from Heaven](#the-horse-from-heaven) won the Indian Competition at the Academy-qualifying Bengaluru International Short Film Festival 2022 and went forward as India’s entry for Best Live Action Short Film. Arnab photographed it as a student at SRFTI.",
-      "lineage": [],
-      "facts": [],
-      "photos": []
+      "text": "[The Horse from Heaven](#the-horse-from-heaven) won the Indian Competition at the Academy-qualifying Bengaluru International Short Film Festival 2022 and went forward as India’s entry for Best Live Action Short Film. Arnab photographed it as a student at SRFTI."
     }
   ],
   "honours": [
@@ -663,26 +664,20 @@
     {
       "year": "2022",
       "honour": "Best Cinematography",
-      "festival": "Alphaviram, National Institute of Design",
-      "film": ""
+      "festival": "Alphaviram, National Institute of Design"
     },
     {
       "year": "2021",
       "honour": "Best Cinematography",
-      "festival": "The Himalayan Film Festival",
-      "film": ""
+      "festival": "The Himalayan Film Festival"
     },
     {
-      "year": "",
       "honour": "Best Cinematography",
-      "festival": "Waves Film Festival, Goa",
-      "film": ""
+      "festival": "Waves Film Festival, Goa"
     },
     {
-      "year": "",
       "honour": "Best Cinematography",
-      "festival": "Kolkata International Film Festival",
-      "film": ""
+      "festival": "Kolkata International Film Festival"
     }
   ],
   "festivals": [
