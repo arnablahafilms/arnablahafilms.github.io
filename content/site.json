@@ -29,28 +29,24 @@
   },
   "hero": [
     {
-      "image": "img/ds01.webp",
-      "caption": "Destiny, 2025"
-    },
-    {
       "image": "img/gp02.webp",
       "caption": "Searching for the Grandpa, 2025"
     },
     {
-      "image": "img/hf01.webp",
-      "caption": "The Horse from Heaven, 2022"
+      "image": "img/ds01.webp",
+      "caption": "Destiny, 2025"
     },
     {
-      "image": "img/ds03.webp",
-      "caption": "Destiny, 2025"
+      "image": "img/sh01.webp",
+      "caption": "Saranghae, 2025"
     },
     {
       "image": "img/af01.webp",
       "caption": "Academy of Fine Arts, 2025"
     },
     {
-      "image": "img/sh01.webp",
-      "caption": "Saranghae, 2025"
+      "image": "img/hf01.webp",
+      "caption": "The Horse from Heaven, 2022"
     }
   ],
   "laurels": [
@@ -87,8 +83,8 @@
     "label": "In development · Feature film",
     "title": "Manchester",
     "byline": "A film by Arnab Laha",
-    "text": "His first feature as writer and director. The film is in development; its story stays with the team until it is ready to speak for itself.",
-    "button": "Producers & partners — write to Arnab"
+    "text": "His first feature as a director. The film is in development; its story stays with the team until it is ready to speak for itself.",
+    "button": "Producers & Partners — write to Arnab"
   },
   "films": [
     {
@@ -138,23 +134,6 @@
         "label": "Watch the promo",
         "url": "https://vimeo.com/950520385/ab8bbc5e4d"
       }
-    },
-    {
-      "title": "Goodbye Venice",
-      "slug": "goodbye-venice",
-      "status": "Coming soon",
-      "format": "Film",
-      "roles": [
-        "Director of photography"
-      ],
-      "cats": [
-        "cin"
-      ],
-      "list_only": false,
-      "director": "Nilanjan Mukherjee",
-      "production": "Queentales Studios · Cinenic Studios",
-      "lead": "A musical from Queentales Studios and Cinenic Studios, directed by Nilanjan Mukherjee.",
-      "poster": "img/po-goodbye-venice.webp"
     },
     {
       "title": "Searching for the Grandpa",
@@ -276,31 +255,6 @@
       ]
     },
     {
-      "title": "IKŌ",
-      "slug": "iko",
-      "year": "2025",
-      "format": "Lab project",
-      "roles": [
-        "Cinematographer"
-      ],
-      "cats": [
-        "cin",
-        "intl"
-      ],
-      "list_only": false,
-      "production": "Kyoto Filmmakers Lab 2025",
-      "place": "Kyoto, Japan",
-      "lead": "Arnab’s cinematography fellowship project at the Kyoto Filmmakers Lab 2025.",
-      "notes": "The lab is supported by Shochiku, Toei, the Japan Foundation and Japan’s Agency for Cultural Affairs, and brings twenty filmmakers from around the world into Kyoto’s historic Shochiku studios.",
-      "laurels": [
-        {
-          "top": "Fellowship project",
-          "title": "Kyoto Filmmakers Lab",
-          "bottom": "Japan 2025"
-        }
-      ]
-    },
-    {
       "title": "Academy of Fine Arts",
       "slug": "academy-of-fine-arts",
       "year": "2025",
@@ -359,23 +313,6 @@
           "bottom": "2025"
         }
       ]
-    },
-    {
-      "title": "Calcutta ’99",
-      "slug": "calcutta-99",
-      "year": "2023",
-      "format": "Film",
-      "roles": [
-        "Director of photography"
-      ],
-      "cats": [
-        "cin"
-      ],
-      "list_only": false,
-      "director": "Jayabrata Das",
-      "production": "Pramod Films · Queentales Entertainment · Cinenic",
-      "lead": "A crime thriller about the year a city’s fate changed. Arnab developed the story with director Jayabrata Das during the pandemic, then photographed it.",
-      "poster": "img/po-calcutta99.webp"
     },
     {
       "title": "Lullaby",
@@ -491,37 +428,13 @@
       "cats": []
     },
     {
-      "title": "Aaduri",
-      "slug": "aaduri",
+      "title": "Aduri",
+      "slug": "aduri",
+      "alt": "The Adorable",
+      "year": "2026",
       "format": "Feature film",
       "list_only": true,
       "cats": []
-    },
-    {
-      "title": "Puma",
-      "slug": "puma",
-      "format": "Advertising film",
-      "roles": [
-        "Tetris Studios"
-      ],
-      "cats": [
-        "com"
-      ],
-      "list_only": true,
-      "link": "https://youtu.be/6Twmltjg5Ks"
-    },
-    {
-      "title": "Khadim’s",
-      "slug": "khadims",
-      "format": "Advertising film",
-      "roles": [
-        "Tetris Studios"
-      ],
-      "cats": [
-        "com"
-      ],
-      "list_only": true,
-      "link": "#commercial"
     }
   ],
   "fellowships": [
@@ -616,13 +529,6 @@
       ]
     },
     {
-      "place": "Goa",
-      "when": "India · 2023",
-      "tag": "Creative Minds of Tomorrow",
-      "title": "International Film Festival of India",
-      "text": "Selected among the top 75 young creatives at IFFI’s Creative Minds of Tomorrow, recognised for graphic design — the same eye for composition that runs through his painting and production design."
-    },
-    {
       "place": "The Academy",
       "when": "2022 – 23",
       "tag": "India’s entry · Live Action Short",
@@ -648,12 +554,6 @@
       "honour": "Golden Raven",
       "festival": "Arctic International Film Festival",
       "film": "The Horse from Heaven"
-    },
-    {
-      "year": "2023",
-      "honour": "Top 75, Creative Minds of Tomorrow",
-      "festival": "International Film Festival of India, Goa",
-      "film": "Graphic design"
     },
     {
       "year": "2022",
