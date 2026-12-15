@@ -1,0 +1,812 @@
+{
+  "email": "arnablaha.fr@gmail.com",
+  "business": "tetrisstudios.ts@gmail.com",
+  "hero": [
+    {
+      "image": "img/ds01.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/gp02.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/hf01.webp",
+      "caption": "The Horse from Heaven, 2022"
+    },
+    {
+      "image": "img/ds03.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/af01.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/sh01.webp",
+      "caption": "Saranghae, 2025"
+    }
+  ],
+  "laurels": [
+    {
+      "top": "India’s entry",
+      "title": "95th Academy Awards",
+      "bottom": "The Horse from Heaven"
+    },
+    {
+      "top": "Fellow",
+      "title": "CHANEL × BIFF Asian Film Academy",
+      "bottom": "Busan 2025"
+    },
+    {
+      "top": "Fellow",
+      "title": "Kyoto Filmmakers Lab",
+      "bottom": "Japan 2025"
+    },
+    {
+      "top": "Special Diploma",
+      "title": "VGIK International Film Festival",
+      "bottom": "Moscow 2025"
+    }
+  ],
+  "selected": [
+    "the-horse-from-heaven",
+    "searching-for-the-grandpa",
+    "saranghae",
+    "destiny",
+    "academy-of-fine-arts",
+    "ghunn"
+  ],
+  "portrait": "img/portrait.webp",
+  "busan_photos": [
+    {
+      "image": "img/ev-biff.webp",
+      "caption": "The 30th Busan International Film Festival"
+    },
+    {
+      "image": "img/ev-kimjeewoon.webp",
+      "caption": "With Kim Jee-woon"
+    },
+    {
+      "image": "img/ev-saranghae-set.webp",
+      "caption": "On the set of Saranghae"
+    },
+    {
+      "image": "img/ev-biff-carpet.webp",
+      "caption": "The red carpet"
+    }
+  ],
+  "moscow_photos": [
+    {
+      "image": "img/ev-vgik-opening.webp",
+      "caption": "Opening ceremony"
+    },
+    {
+      "image": "img/ev-vgik-diploma.webp",
+      "caption": "The Special Diploma"
+    }
+  ],
+  "commercial_photos": [
+    {
+      "image": "img/ev-ad-1.webp",
+      "caption": "On set"
+    },
+    {
+      "image": "img/ev-ad-2.webp",
+      "caption": "Behind the lens"
+    }
+  ],
+  "brands": [
+    "OnePlus",
+    "BMW",
+    "Vivo",
+    "Tata Motors",
+    "Puma",
+    "Khadim’s",
+    "Jewelbox",
+    "Aditya Birla",
+    "Merlin"
+  ],
+  "frames": [
+    {
+      "image": "img/ds01.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/gp02.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/hf01.webp",
+      "caption": "The Horse from Heaven, 2022"
+    },
+    {
+      "image": "img/af01.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/sh01.webp",
+      "caption": "Saranghae, 2025"
+    },
+    {
+      "image": "img/ds03.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/gp01.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/af02.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/gh01.webp",
+      "caption": "Ghunn, 2022"
+    },
+    {
+      "image": "img/gp06.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/hf02.webp",
+      "caption": "The Horse from Heaven, 2022"
+    },
+    {
+      "image": "img/ds05.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/af05.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/sh05.webp",
+      "caption": "Saranghae, 2025"
+    },
+    {
+      "image": "img/gp09.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/gh03.webp",
+      "caption": "Ghunn, 2022"
+    },
+    {
+      "image": "img/ds08.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/af07.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    }
+  ],
+  "onset": [
+    {
+      "image": "img/ev-saranghae-set.webp",
+      "caption": "On the set of Saranghae, Busan"
+    },
+    {
+      "image": "img/ev-kimjeewoon.webp",
+      "caption": "With Kim Jee-woon, Busan"
+    },
+    {
+      "image": "img/ev-vgik-diploma.webp",
+      "caption": "Special Diploma, VGIK, Moscow"
+    },
+    {
+      "image": "img/ev-ad-2.webp",
+      "caption": "On a commercial set"
+    }
+  ],
+  "films": [
+    {
+      "slug": "manchester",
+      "title": "Manchester",
+      "status": "In development",
+      "format": "Feature film",
+      "roles": [
+        "Writer",
+        "Director"
+      ],
+      "cats": [
+        "dir",
+        "scr"
+      ],
+      "list_only": true,
+      "link": "#debut"
+    },
+    {
+      "slug": "andharani-ma",
+      "title": "Andharani Ma",
+      "year": "2026",
+      "format": "Feature film",
+      "roles": [
+        "Cinematographer",
+        "Production designer"
+      ],
+      "cats": [
+        "cin",
+        "pd"
+      ],
+      "list_only": true
+    },
+    {
+      "slug": "colored-sweets",
+      "title": "Colored Sweets",
+      "year": "2026",
+      "format": "Feature film",
+      "roles": [
+        "Director of photography"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "watch": {
+        "label": "Watch the promo",
+        "url": "https://vimeo.com/950520385/ab8bbc5e4d"
+      }
+    },
+    {
+      "slug": "goodbye-venice",
+      "title": "Goodbye Venice",
+      "status": "Coming soon",
+      "format": "Film",
+      "roles": [
+        "Director of photography"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "director": "Nilanjan Mukherjee",
+      "production": "Queentales Studios · Cinenic Studios",
+      "lead": "A musical from Queentales Studios and Cinenic Studios, directed by Nilanjan Mukherjee.",
+      "poster": "img/po-goodbye-venice.webp"
+    },
+    {
+      "slug": "searching-for-the-grandpa",
+      "title": "Searching for the Grandpa",
+      "year": "2025",
+      "format": "Short film",
+      "roles": [
+        "Cinematographer",
+        "Screenwriter"
+      ],
+      "cats": [
+        "cin",
+        "scr",
+        "intl"
+      ],
+      "place": "Kashmir · Syrian collaboration",
+      "badge": "Special Diploma — VGIK International Film Festival, Moscow",
+      "lead": "Children, shepherds and stone houses held against the scale of the Kashmir mountains — a Syrian collaboration that Arnab wrote and photographed.",
+      "notes": "At the VGIK International Film Festival in Moscow, competing with films from 56 countries, the film received the Special Diploma Prize. Filmmakers, faculty and international guests responded to its emotional restraint and visual discipline.",
+      "laurels": [
+        {
+          "top": "Special Diploma",
+          "title": "VGIK International Film Festival",
+          "bottom": "Moscow 2025"
+        }
+      ],
+      "honours": [
+        "Special Diploma Prize (Student Jury) — VGIK International Film Festival, Moscow, 2025"
+      ],
+      "hero": "img/gp02.webp",
+      "stills": [
+        "img/gp01.webp",
+        "img/gp03.webp",
+        "img/gp05.webp",
+        "img/gp06.webp",
+        "img/gp08.webp",
+        "img/gp07.webp",
+        "img/gp09.webp",
+        "img/gp10.webp",
+        "img/gp11.webp",
+        "img/gp12.webp",
+        "img/gp13.webp",
+        "img/gp14.webp"
+      ]
+    },
+    {
+      "slug": "saranghae",
+      "title": "Saranghae",
+      "year": "2025",
+      "format": "Short film",
+      "roles": [
+        "Cinematographer"
+      ],
+      "cats": [
+        "cin",
+        "intl"
+      ],
+      "production": "CHANEL × BIFF Asian Film Academy 2025",
+      "mentor": "Kim Jee-woon",
+      "place": "Busan, South Korea",
+      "badge": "CHANEL × BIFF Asian Film Academy, Busan",
+      "lead": "A Korean short made inside the CHANEL × BIFF Asian Film Academy with an Iranian director — languages, cultures and filmmaking traditions meeting in one city at night.",
+      "notes": "Made under the mentorship of Kim Jee-woon (A Bittersweet Life, I Saw the Devil, The Good, the Bad, the Weird). Car glass, street light and the glow of a phone carry most of the film’s light.",
+      "laurels": [
+        {
+          "top": "Fellowship film",
+          "title": "CHANEL × BIFF Asian Film Academy",
+          "bottom": "Busan 2025"
+        }
+      ],
+      "hero": "img/sh01.webp",
+      "stills": [
+        "img/sh02.webp",
+        "img/sh03.webp",
+        "img/sh04.webp",
+        "img/sh05.webp",
+        "img/sh06.webp",
+        "img/sh07.webp",
+        "img/sh08.webp",
+        "img/sh09.webp"
+      ],
+      "onset": [
+        {
+          "image": "img/ev-saranghae-set.webp",
+          "caption": "On the set of Saranghae, Busan, 2025"
+        }
+      ]
+    },
+    {
+      "slug": "destiny",
+      "title": "Destiny",
+      "alt": "宿命 · Sadame",
+      "year": "2025",
+      "format": "Short film",
+      "roles": [
+        "Cinematographer"
+      ],
+      "cats": [
+        "cin",
+        "intl"
+      ],
+      "place": "Japan · Japanese collaboration",
+      "badge": "A Japanese collaboration",
+      "lead": "A Japanese period piece: paper screens, lamplight, kimono and the long patience of interiors.",
+      "hero": "img/ds01.webp",
+      "stills": [
+        "img/ds02.webp",
+        "img/ds03.webp",
+        "img/ds04.webp",
+        "img/ds05.webp",
+        "img/ds06.webp",
+        "img/ds07.webp",
+        "img/ds08.webp",
+        "img/ds09.webp",
+        "img/ds10.webp"
+      ]
+    },
+    {
+      "slug": "iko",
+      "title": "IKŌ",
+      "year": "2025",
+      "format": "Lab project",
+      "roles": [
+        "Cinematographer"
+      ],
+      "cats": [
+        "cin",
+        "intl"
+      ],
+      "production": "Kyoto Filmmakers Lab 2025",
+      "place": "Kyoto, Japan",
+      "lead": "Arnab’s cinematography fellowship project at the Kyoto Filmmakers Lab 2025.",
+      "notes": "The lab is supported by Shochiku, Toei, the Japan Foundation and Japan’s Agency for Cultural Affairs, and brings twenty filmmakers from around the world into Kyoto’s historic Shochiku studios.",
+      "laurels": [
+        {
+          "top": "Fellowship project",
+          "title": "Kyoto Filmmakers Lab",
+          "bottom": "Japan 2025"
+        }
+      ]
+    },
+    {
+      "slug": "academy-of-fine-arts",
+      "title": "Academy of Fine Arts",
+      "year": "2025",
+      "format": "Feature film",
+      "roles": [
+        "Director of photography",
+        "Production designer",
+        "Screenwriter"
+      ],
+      "cats": [
+        "cin",
+        "scr",
+        "pd"
+      ],
+      "badge": "Director of photography, production designer and co-writer",
+      "lead": "A feature made in tribute to Quentin Tarantino, its world drawn in the bold colours of a comic-book poster.",
+      "notes": "Arnab built the film’s look on complementary colour — reds set against greens — and shaped it from three sides: as director of photography, production designer and co-writer of the screenplay.",
+      "watch": {
+        "label": "Watch the teaser",
+        "url": "https://drive.google.com/file/d/1uphTYQQHAVHJOOo6wbxbmpRMLye8xeYU/view"
+      },
+      "hero": "img/af01.webp",
+      "poster": "img/po-aofa.webp",
+      "stills": [
+        "img/af02.webp",
+        "img/af03.webp",
+        "img/af04.webp",
+        "img/af05.webp",
+        "img/af06.webp",
+        "img/af07.webp",
+        "img/af08.webp",
+        "img/af09.webp",
+        "img/af10.webp",
+        "img/af11.webp",
+        "img/af12.webp",
+        "img/af13.webp"
+      ]
+    },
+    {
+      "slug": "the-strange-life-of-dhrubo",
+      "title": "The Strange Life of Dhrubo",
+      "year": "2025",
+      "format": "Feature film",
+      "roles": [
+        "Director of photography"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "laurels": [
+        {
+          "top": "Best Film",
+          "title": "Kolkata International Film Festival",
+          "bottom": "2025"
+        }
+      ]
+    },
+    {
+      "slug": "calcutta-99",
+      "title": "Calcutta ’99",
+      "year": "2023",
+      "format": "Film",
+      "roles": [
+        "Director of photography"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "director": "Jayabrata Das",
+      "production": "Pramod Films · Queentales Entertainment · Cinenic",
+      "lead": "A crime thriller about the year a city’s fate changed. Arnab developed the story with director Jayabrata Das during the pandemic, then photographed it.",
+      "poster": "img/po-calcutta99.webp"
+    },
+    {
+      "slug": "lullaby",
+      "title": "Lullaby",
+      "year": "2023",
+      "format": "Short film",
+      "roles": [
+        "Art director"
+      ],
+      "cats": [
+        "pd"
+      ],
+      "director": "Imamul Baker Apolo",
+      "production": "Satyajit Ray Film & Television Institute",
+      "lead": "A Satyajit Ray Film & Television Institute short directed by Imamul Baker Apolo, with Arnab as art director.",
+      "watch": {
+        "label": "Watch the film",
+        "url": "https://drive.google.com/file/d/1aOVdPKYFjRUm587EwQSuoO65AMY6boB/view"
+      },
+      "poster": "img/po-lullaby.webp"
+    },
+    {
+      "slug": "the-horse-from-heaven",
+      "title": "The Horse from Heaven",
+      "alt": "Mur Ghurar Duronto Goti",
+      "year": "2022",
+      "format": "Short film",
+      "roles": [
+        "Cinematographer"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "director": "Maharshi Tuhin Kashyap",
+      "production": "Satyajit Ray Film & Television Institute",
+      "place": "Assamese · India",
+      "badge": "India’s entry to the 95th Academy Awards",
+      "lead": "Kuxhol, an Ojapali performer, swears his Goti is the fastest horse in the world. Everyone else can see a donkey.",
+      "notes": "The images had to hold two truths at once: the audience sees a donkey, while the people in Kuxhol’s stories see a horse. The Ojapali performance tradition gave the salon scenes their heightened realism. The most difficult performer on set was Goti himself — the donkey would not hold his mark.",
+      "laurels": [
+        {
+          "top": "India’s entry",
+          "title": "95th Academy Awards",
+          "bottom": "Live Action Short"
+        },
+        {
+          "top": "Winner",
+          "title": "Bengaluru International Short Film Festival",
+          "bottom": "2022"
+        },
+        {
+          "top": "Golden Raven",
+          "title": "Arctic International Film Festival",
+          "bottom": "2024"
+        }
+      ],
+      "honours": [
+        "Winner — VGIK International Student Festival",
+        "Best Cinematography — The Himalayan Film Festival",
+        "Selected — Kolkata International Film Festival 2022"
+      ],
+      "watch": {
+        "label": "Watch on YouTube",
+        "url": "https://youtu.be/xB0EJH90F1M"
+      },
+      "hero": "img/hf01.webp",
+      "poster": "img/po-hfh.webp",
+      "stills": [
+        "img/hf02.webp",
+        "img/hf03.webp",
+        "img/hf04.webp",
+        "img/hf05.webp",
+        "img/hf06.webp"
+      ]
+    },
+    {
+      "slug": "ghunn",
+      "title": "Ghunn",
+      "alt": "Termites",
+      "year": "2022",
+      "format": "Short film",
+      "roles": [
+        "Cinematographer",
+        "Co-producer"
+      ],
+      "cats": [
+        "cin"
+      ],
+      "badge": "Cinematographer and co-producer",
+      "lead": "A short film of decaying rooms and green half-light.",
+      "watch": {
+        "label": "Watch the film",
+        "url": "https://drive.google.com/file/d/1KaOxLxs7OIxsaHjNOZUbklVq5tQDh73w/view"
+      },
+      "hero": "img/gh01.webp",
+      "stills": [
+        "img/gh02.webp",
+        "img/gh03.webp",
+        "img/gh04.webp",
+        "img/gh05.webp",
+        "img/gh06.webp"
+      ]
+    },
+    {
+      "slug": "nirrti",
+      "title": "Nirrti",
+      "year": "2018",
+      "format": "Short film",
+      "roles": [],
+      "cats": [],
+      "list_only": true
+    },
+    {
+      "slug": "aaduri",
+      "title": "Aaduri",
+      "format": "Feature film",
+      "roles": [],
+      "cats": [],
+      "list_only": true
+    },
+    {
+      "slug": "puma",
+      "title": "Puma",
+      "format": "Advertising film",
+      "roles": [
+        "Tetris Studios"
+      ],
+      "cats": [
+        "com"
+      ],
+      "list_only": true,
+      "link": "https://youtu.be/6Twmltjg5Ks"
+    },
+    {
+      "slug": "khadims",
+      "title": "Khadim’s",
+      "format": "Advertising film",
+      "roles": [
+        "Tetris Studios"
+      ],
+      "cats": [
+        "com"
+      ],
+      "list_only": true,
+      "link": "#commercial"
+    }
+  ],
+  "honours": [
+    {
+      "year": "2025",
+      "honour": "Special Diploma Prize",
+      "festival": "VGIK International Film Festival, Moscow",
+      "film": "Searching for the Grandpa"
+    },
+    {
+      "year": "2025",
+      "honour": "Best Film",
+      "festival": "Kolkata International Film Festival",
+      "film": "The Strange Life of Dhrubo"
+    },
+    {
+      "year": "2024",
+      "honour": "Golden Raven",
+      "festival": "Arctic International Film Festival",
+      "film": "The Horse from Heaven"
+    },
+    {
+      "year": "2023",
+      "honour": "Top 75, Creative Minds of Tomorrow",
+      "festival": "International Film Festival of India, Goa",
+      "film": "Graphic design"
+    },
+    {
+      "year": "2022",
+      "honour": "Winner, Indian Competition",
+      "festival": "Bengaluru International Short Film Festival",
+      "film": "The Horse from Heaven"
+    },
+    {
+      "year": "2022",
+      "honour": "Best Cinematography",
+      "festival": "Alphaviram, National Institute of Design",
+      "film": ""
+    },
+    {
+      "year": "2021",
+      "honour": "Best Cinematography",
+      "festival": "The Himalayan Film Festival",
+      "film": ""
+    },
+    {
+      "year": "",
+      "honour": "Best Cinematography",
+      "festival": "Waves Film Festival, Goa",
+      "film": ""
+    },
+    {
+      "year": "",
+      "honour": "Best Cinematography",
+      "festival": "Kolkata International Film Festival",
+      "film": ""
+    }
+  ],
+  "festivals": [
+    "the Academy Awards",
+    "Busan",
+    "Kolkata",
+    "Bengaluru",
+    "Melbourne",
+    "Jaipur",
+    "VGIK Moscow",
+    "Golden Raven, Russia",
+    "Cineteca, Mexico",
+    "Italy"
+  ],
+  "journey": [
+    {
+      "when": "School",
+      "text": "Bhartiya Vidya Bhavan, Kolkata",
+      "kind": "Education"
+    },
+    {
+      "when": "Graduation",
+      "text": "St. Xavier’s College, Kolkata — multimedia and animation; member of the working committee",
+      "kind": "Education"
+    },
+    {
+      "when": "Masters",
+      "text": "Cinematography, Satyajit Ray Film & Television Institute, Kolkata",
+      "kind": "Education"
+    },
+    {
+      "when": "2018",
+      "text": "Nirrti — short film",
+      "kind": "Film"
+    },
+    {
+      "when": "2021",
+      "text": "Best Cinematography, The Himalayan Film Festival",
+      "kind": "Award"
+    },
+    {
+      "when": "2022",
+      "text": "The Horse from Heaven — cinematographer; India’s entry to the 95th Academy Awards",
+      "kind": "Film"
+    },
+    {
+      "when": "2022",
+      "text": "Ghunn (Termites) — cinematographer and co-producer",
+      "kind": "Film"
+    },
+    {
+      "when": "2022",
+      "text": "Best Cinematography, Alphaviram, NID Ahmedabad",
+      "kind": "Award"
+    },
+    {
+      "when": "2023",
+      "text": "Calcutta ’99 — director of photography; Lullaby — art director",
+      "kind": "Film"
+    },
+    {
+      "when": "2023",
+      "text": "Top 75, Creative Minds of Tomorrow, IFFI Goa",
+      "kind": "Recognition"
+    },
+    {
+      "when": "2024",
+      "text": "Golden Raven for The Horse from Heaven, Arctic International Film Festival",
+      "kind": "Award"
+    },
+    {
+      "when": "2025",
+      "text": "Academy of Fine Arts — director of photography, production designer, screenwriter",
+      "kind": "Film"
+    },
+    {
+      "when": "2025",
+      "text": "The Strange Life of Dhrubo — Best Film, Kolkata International Film Festival",
+      "kind": "Award"
+    },
+    {
+      "when": "2025",
+      "text": "CHANEL × BIFF Asian Film Academy, Busan — cinematography fellow",
+      "kind": "Fellowship"
+    },
+    {
+      "when": "2025",
+      "text": "Kyoto Filmmakers Lab, Japan — cinematography fellow",
+      "kind": "Fellowship"
+    },
+    {
+      "when": "2025",
+      "text": "VGIK International Film Festival, Moscow — Special Diploma Prize",
+      "kind": "Award"
+    },
+    {
+      "when": "Now",
+      "text": "Tetris Studios — founder; advertising films and brand content",
+      "kind": "Studio"
+    },
+    {
+      "when": "Now",
+      "text": "Manchester — debut feature as writer and director, in development",
+      "kind": "Direction"
+    }
+  ],
+  "press": [
+    {
+      "date": "2025",
+      "outlet": "Satyajit Ray Film & Television Institute",
+      "title": "SRFTI cinematography alumnus Arnab Laha selected for the CHANEL × BIFF Asian Film Academy",
+      "link": "https://srfti.ac.in/news/arnab-laha-an-alumnus-of-srfti-in-selected-in-chanel-x-biff-asian-film-academy-programme/"
+    },
+    {
+      "date": "2024",
+      "outlet": "Golden Raven Film Festival",
+      "title": "The Horse from Heaven — competitive programme, short live-action films",
+      "link": "https://en.goldenravenfilmfest.ru/the_horse_from_heaven"
+    },
+    {
+      "date": "7 Oct 2022",
+      "outlet": "My Kolkata · The Telegraph",
+      "title": "Interview: the SRFTI student who shot India’s Oscar entry for Best Live Action Short",
+      "link": "https://obeta.ttef.in/entertainment/srfti-student-on-shooting-short-film-that-is-indias-oscar-entry-in-best-live-action-short-film-category/cid/1890680"
+    },
+    {
+      "date": "Profile",
+      "outlet": "IMDb",
+      "title": "Arnab Laha — credits as cinematographer, producer and production designer",
+      "link": "https://www.imdb.com/name/nm10125371/"
+    }
+  ]
+}
