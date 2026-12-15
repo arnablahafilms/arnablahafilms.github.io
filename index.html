@@ -542,11 +542,12 @@ const watch=root=>$$('[data-r]:not(.in)',root).forEach(el=>{io?io.observe(el):el
 const ti=$('#ti');let seen=false;try{seen=sessionStorage.getItem('al-v2')==='1'}catch(e){}
 if(seen||RM) ti.classList.add('fast');
 const t0=performance.now(), minT=RM?200:(seen?1300:3900);
-const fontsReady=D.fonts?Promise.race([Promise.all([D.fonts.load('300 100px "Cormorant Garamond"'),D.fonts.load('400 12px Jost')]),new Promise(r=>setTimeout(r,1500))]):Promise.resolve();
+const fontsReady=(D.fonts?Promise.race([Promise.all([D.fonts.load('300 100px "Cormorant Garamond"'),D.fonts.load('400 12px Jost')]),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).catch(()=>{});
 fontsReady.then(()=>ti.classList.add('go'));
 const contentReady=fetch('content/site.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(init).catch(()=>{$('#hf-cap').textContent='The site content could not be loaded. Please refresh the page.'});
 const imgReady=contentReady.then(()=>new Promise(r=>{const i=$('.hf img');if(!i||i.complete)r();else{i.addEventListener('load',r,{once:true});i.addEventListener('error',r,{once:true})}}));
-Promise.race([Promise.all([fontsReady,imgReady]),new Promise(r=>setTimeout(r,7000))]).then(()=>setTimeout(openSite,Math.max(0,minT-(performance.now()-t0))));
+Promise.race([Promise.all([fontsReady,imgReady]).catch(()=>{}),new Promise(r=>setTimeout(r,7000))]).then(()=>setTimeout(openSite,Math.max(0,minT-(performance.now()-t0))));
+setTimeout(openSite,9000);
 ti.addEventListener('click',openSite);
 function openSite(){
   if(opened)return;opened=true;try{sessionStorage.setItem('al-v2','1')}catch(e){}
