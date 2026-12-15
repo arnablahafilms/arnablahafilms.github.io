@@ -49,6 +49,7 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd,blockquote{margin:0}ul,ol{list-style:none;paddi
 .sh{display:flex;align-items:center;justify-content:center;gap:20px;text-align:center}.sh::before,.sh::after{content:"";flex:0 1 80px;height:1px;background:var(--line)}
 .t2{font:300 clamp(40px,5.2vw,70px)/1.05 var(--serif);text-align:center;margin:18px auto 0;max-width:20ch}
 .intro{font:400 clamp(19px,1.5vw,21px)/1.6 var(--serif);color:var(--soft);text-align:center;max-width:56ch;margin:22px auto 0}
+.il{border-bottom:1px solid var(--acc);transition:border-color .4s}.il:hover{border-color:var(--ink)}
 .prose p{font:400 clamp(19px,1.45vw,21px)/1.62 var(--serif);color:var(--soft)}.prose p.cap{font:400 11px/1.7 var(--sans);letter-spacing:.24em;color:var(--ink)}.prose p+p{margin-top:.9em}.prose em{color:var(--ink)}
 .tl{display:inline-flex;align-items:center;gap:12px;font:400 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--ink);padding:10px 0 9px;border-bottom:1px solid rgba(236,230,218,.3);transition:border-color .5s,gap .5s var(--e)}.tl:hover{border-color:var(--ink);gap:18px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:0 28px;border:1px solid rgba(236,230,218,.38);font:400 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;transition:background .5s,color .5s,border-color .5s}.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -111,7 +112,7 @@ html.js .ph[data-r] img{transform:scale(1.045);transition:transform 2.4s var(--e
 </header>
 <nav id="menu" aria-hidden="true" aria-label="Menu">
   <a href="#films" style="--i:1">Selected films</a><a href="#filmography" style="--i:2">Filmography</a><a href="#fellowships" style="--i:3">Fellowships</a><a href="#about" style="--i:4">About</a><a href="#debut" style="--i:5">Manchester</a><a href="#commercial" style="--i:6">Commercial</a><a href="#frames" style="--i:7">Frames</a><a href="#journey" style="--i:8">Journey</a><a href="#press" style="--i:9">Press</a><a href="#contact" style="--i:10">Contact</a>
-  <p class="cap">arnablaha.fr@gmail.com &nbsp;·&nbsp; Kolkata, India</p>
+  <p class="cap" id="mn-c">arnablaha.fr@gmail.com &nbsp;·&nbsp; Kolkata, India</p>
 </nav>
 
 <main>
@@ -134,9 +135,9 @@ html.js .hero [data-h]{opacity:0;transform:translateY(14px);transition:opacity 1
   <figure class="hf" id="hf" data-h></figure>
   <div class="hf-c" data-h><em id="hf-cap"></em><span class="cap">Cinematography by Arnab Laha</span></div>
   <h1 class="hn" data-h>Arnab Laha</h1>
-  <p class="cap roles" data-h>Filmmaker &nbsp;·&nbsp; Director &nbsp;·&nbsp; Cinematographer &nbsp;·&nbsp; Screenwriter</p>
-  <p class="cap loc" data-h>Kolkata, India</p>
-  <div class="acts" data-h><a class="tl" href="#films">Selected films</a><a class="tl" href="https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view" target="_blank" rel="noopener">Watch the showreel ↗</a></div>
+  <p class="cap roles" data-h data-t="text.roles">Filmmaker &nbsp;·&nbsp; Director &nbsp;·&nbsp; Cinematographer &nbsp;·&nbsp; Screenwriter</p>
+  <p class="cap loc" data-h data-t="text.location">Kolkata, India</p>
+  <div class="acts" data-h><a class="tl" href="#films">Selected films</a><a class="tl" id="reel-l" href="https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view" target="_blank" rel="noopener">Watch the showreel ↗</a></div>
 </section>
 
 <!-- ============ LAURELS + STATEMENT ============ -->
@@ -150,9 +151,9 @@ html.js .hero [data-h]{opacity:0;transform:translateY(14px);transition:opacity 1
 <div class="wrap"><div class="laurels" id="laurels" aria-label="Distinctions"></div></div>
 <section class="stmt sec wrap" id="s-intro">
   <p class="cap" data-r>Statement</p>
-  <blockquote data-r>“I see cinema as a language of images, silences and human experiences.”</blockquote>
+  <blockquote data-r data-t="text.statement" data-f="q">“I see cinema as a language of images, silences and human experiences.”</blockquote>
   <p class="cap by" data-r>Arnab Laha</p>
-  <p class="intro" data-r>Arnab Laha is a filmmaker from Kolkata, working across cinematography, direction, screenwriting and production design. Trained at the Satyajit Ray Film &amp; Television Institute, he photographed <em>The Horse from Heaven</em>, India’s entry to the 95th Academy Awards. In 2025 he was a cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan and at the Kyoto Filmmakers Lab. He is now developing <em>Manchester</em>, his first feature as director.</p>
+  <p class="intro" data-r data-t="text.intro">Arnab Laha is a filmmaker from Kolkata, working across cinematography, direction, screenwriting and production design. Trained at the Satyajit Ray Film &amp; Television Institute, he photographed <em>The Horse from Heaven</em>, India’s entry to the 95th Academy Awards. In 2025 he was a cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan and at the Kyoto Filmmakers Lab. He is now developing <em>Manchester</em>, his first feature as director.</p>
 </section>
 
 <!-- ============ SELECTED FILMS ============ -->
@@ -168,8 +169,8 @@ html.js .hero [data-h]{opacity:0;transform:translateY(14px);transition:opacity 1
 </style>
 <section class="sec" id="s-films" aria-labelledby="sf-h" style="padding-bottom:0">
   <div class="wrap">
-    <p class="cap sh" data-r>Selected work</p>
-    <h2 class="t2" id="sf-h" data-r>Six films</h2>
+    <p class="cap sh" data-r data-t="text.films_label">Selected work</p>
+    <h2 class="t2" id="sf-h" data-r data-t="text.films_title">Six films</h2>
     <div id="sel" style="margin-top:clamp(30px,6vh,60px)"></div>
   </div>
 </section>
@@ -184,11 +185,11 @@ html.js .hero [data-h]{opacity:0;transform:translateY(14px);transition:opacity 1
 </style>
 <section class="deb" id="s-debut" aria-labelledby="deb-h">
   <div class="wrap"><div class="box" data-r>
-    <p class="cap">In development &nbsp;·&nbsp; Feature film</p>
-    <h2 id="deb-h">Manchester</h2>
-    <p class="by">A film by Arnab Laha</p>
-    <p class="d">His first feature as writer and director. The film is in development; its story stays with the team until it is ready to speak for itself.</p>
-    <a class="btn" href="#contact">Producers &amp; partners — write to Arnab</a>
+    <p class="cap" data-t="manchester.label">In development &nbsp;·&nbsp; Feature film</p>
+    <h2 id="deb-h" data-t="manchester.title">Manchester</h2>
+    <p class="by" data-t="manchester.byline">A film by Arnab Laha</p>
+    <p class="d" data-t="manchester.text">His first feature as writer and director. The film is in development; its story stays with the team until it is ready to speak for itself.</p>
+    <a class="btn" href="#contact" data-t="manchester.button">Producers &amp; partners — write to Arnab</a>
   </div></div>
 </section>
 
@@ -205,8 +206,8 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 @media(max-width:760px){.fr{grid-template-columns:76px minmax(0,1fr);row-gap:4px}.fr .r,.fr .k{grid-column:2;text-align:left}}
 </style>
 <section class="sec wrap" id="s-filmography" aria-labelledby="fl-h">
-  <p class="cap sh" data-r>Complete works</p>
-  <h2 class="t2" id="fl-h" data-r>Filmography</h2>
+  <p class="cap sh" data-r data-t="text.filmography_label">Complete works</p>
+  <h2 class="t2" id="fl-h" data-r data-t="text.filmography_title">Filmography</h2>
   <div class="ff" id="ff" role="group" aria-label="Filter by discipline" data-r></div>
   <ul class="fl" id="fl"></ul>
 </section>
@@ -226,57 +227,10 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 @media(max-width:900px){.fe{grid-template-columns:1fr}.fe-p{position:static}.fe-g figure{width:calc(50% - 5px)}.hon li{grid-template-columns:64px minmax(0,1fr)}.hon .f,.hon .m{grid-column:2}}
 </style>
 <section class="sec wrap" id="s-fellowships" aria-labelledby="fe-h">
-  <p class="cap sh" data-r>International fellowships</p>
-  <h2 class="t2" id="fe-h" data-r>Busan, Kyoto, Moscow</h2>
-  <p class="intro" data-r>“From Busan to Moscow to Kyoto — every step taught me something that couldn’t be learned from books.”</p>
-  <div style="margin-top:clamp(50px,8vh,90px)">
-    <article class="fe">
-      <div class="fe-p" data-r><b>Busan</b><p class="cap">South Korea &nbsp;·&nbsp; September 2025</p></div>
-      <div>
-        <p class="cap tag" data-r>Cinematography fellow</p>
-        <h3 data-r>CHANEL × BIFF Asian Film Academy</h3>
-        <div class="prose" data-r><p>One of 24 fellows chosen from across Asia, and one of eight cinematographers, for the academy held alongside the 30th Busan International Film Festival — and the only Indian cinematography fellow. Under the mentorship of Kim Jee-woon (<em>A Bittersweet Life</em>, <em>I Saw the Devil</em>, <em>The Good, the Bad, the Weird</em>), Arnab photographed the Korean short <a href="#saranghae" style="border-bottom:1px solid var(--acc)">Saranghae</a> with an Iranian director: several languages, cultures and traditions of filmmaking in a single film.</p></div>
-        <dl data-r><div><dt class="cap">Mentor</dt><dd>Kim Jee-woon</dd></div><div><dt class="cap">Film</dt><dd>Saranghae (2025), cinematographer</dd></div><div><dt class="cap">Institution</dt><dd>Busan International Film Festival</dd></div></dl>
-        <div class="fe-g" id="busan-ph"></div>
-      </div>
-    </article>
-    <article class="fe">
-      <div class="fe-p" data-r><b>Kyoto</b><p class="cap">Japan &nbsp;·&nbsp; 2025</p></div>
-      <div>
-        <p class="cap tag" data-r>Cinematography fellow</p>
-        <h3 data-r>Kyoto Filmmakers Lab</h3>
-        <div class="prose" data-r><p>One of twenty filmmakers selected from thousands of applicants worldwide, and the only cinematographer from India. The residency takes its fellows inside Kyoto’s historic Shochiku studios, where the masters of Japanese cinema shaped their language of composition, rhythm and silence. Arnab’s fellowship project was <a href="#iko" style="border-bottom:1px solid var(--acc)">IKŌ</a>.</p></div>
-        <ul class="lin" data-r aria-label="The studio’s lineage"><li>Kurosawa</li><li>Ozu</li><li>Mizoguchi</li><li>Naruse</li><li>Kinoshita</li></ul>
-        <dl data-r><div><dt class="cap">Supported by</dt><dd>Shochiku, Toei, The Japan Foundation and the Agency for Cultural Affairs, Japan</dd></div><div><dt class="cap">Cohort</dt><dd>Fourteen countries, from Mozambique to Lithuania</dd></div></dl>
-      </div>
-    </article>
-    <article class="fe">
-      <div class="fe-p" data-r><b>Moscow</b><p class="cap">Russia &nbsp;·&nbsp; November 2025</p></div>
-      <div>
-        <p class="cap tag" data-r>Special Diploma Prize</p>
-        <h3 data-r>VGIK International Film Festival</h3>
-        <div class="prose" data-r><p>Arnab represented India at the festival of VGIK — the world’s oldest film school, the institution of Tarkovsky, Eisenstein and Kuleshov. <a href="#searching-for-the-grandpa" style="border-bottom:1px solid var(--acc)">Searching for the Grandpa</a>, which he wrote and photographed in Kashmir, competed against films from 56 countries and received the Special Diploma Prize.</p></div>
-        <dl data-r><div><dt class="cap">Film</dt><dd>Searching for the Grandpa (2025)</dd></div><div><dt class="cap">Institution</dt><dd>Gerasimov Institute of Cinematography</dd></div></dl>
-        <div class="fe-g" id="moscow-ph"></div>
-      </div>
-    </article>
-    <article class="fe">
-      <div class="fe-p" data-r><b>Goa</b><p class="cap">India &nbsp;·&nbsp; 2023</p></div>
-      <div>
-        <p class="cap tag" data-r>Creative Minds of Tomorrow</p>
-        <h3 data-r>International Film Festival of India</h3>
-        <div class="prose" data-r><p>Selected among the top 75 young creatives at IFFI’s Creative Minds of Tomorrow, recognised for graphic design — the same eye for composition that runs through his painting and production design.</p></div>
-      </div>
-    </article>
-    <article class="fe">
-      <div class="fe-p" data-r><b>The Academy</b><p class="cap">2022 – 23</p></div>
-      <div>
-        <p class="cap tag" data-r>India’s entry &nbsp;·&nbsp; Live Action Short</p>
-        <h3 data-r>95th Academy Awards</h3>
-        <div class="prose" data-r><p><a href="#the-horse-from-heaven" style="border-bottom:1px solid var(--acc)">The Horse from Heaven</a> won the Indian Competition at the Academy-qualifying Bengaluru International Short Film Festival 2022 and went forward as India’s entry for Best Live Action Short Film. Arnab photographed it as a student at SRFTI.</p></div>
-      </div>
-    </article>
-  </div>
+  <p class="cap sh" data-r data-t="text.fellowships_label">International fellowships</p>
+  <h2 class="t2" id="fe-h" data-r data-t="text.fellowships_title">Busan, Kyoto, Moscow</h2>
+  <p class="intro" data-r data-t="text.fellowships_quote">“From Busan to Moscow to Kyoto — every step taught me something that couldn’t be learned from books.”</p>
+  <div style="margin-top:clamp(50px,8vh,90px)" id="fe-list"></div>
   <div class="hon" id="s-awards" data-off>
     <p class="cap sh" data-r>Honours</p>
     <ol id="hon"></ol>
@@ -300,16 +254,12 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
   <div class="ab">
     <figure class="ab-ph" data-r><div class="ph"><img id="portrait" alt="Portrait of Arnab Laha with a cinema camera" loading="lazy" decoding="async"></div><figcaption><span class="cap">Arnab Laha</span><span class="cap">Kolkata</span></figcaption></figure>
     <div>
-      <p class="cap" data-r>About</p>
-      <h2 id="ab-h" data-r>A filmmaker who thinks in frames</h2>
-      <p class="lead" data-r>His work is shaped by realism, memory, sensory detail and photographic restraint — images that carry feeling through silence rather than explanation.</p>
-      <div class="ch prose" data-r><p class="cap">The decision</p><p class="drop">Arnab decided at thirteen that he would become a cinematographer; the word alone was enough to draw him in. The night <em>Slumdog Millionaire</em> took home its Oscars, the decision became an ambition he still works towards: to bring that recognition home to Indian cinema one day.</p></div>
-      <div class="ch prose" data-r><p class="cap">Kolkata</p><p>He studied multimedia and animation at St. Xavier’s College, Kolkata, where he also served on the working committee. Painting, illustration and graphic design came first. His portraits are known for their realism, and that habit of looking closely never left the camera.</p></div>
-      <div class="ch prose" data-r><p class="cap">Film school</p><p>He trained in cinematography at the Satyajit Ray Film &amp; Television Institute. There, with his classmate Maharshi Tuhin Kashyap, he photographed <em>The Horse from Heaven</em>, a fable about a man who believes his donkey is the fastest horse in the world. The student film became India’s entry to the 95th Academy Awards.</p></div>
-      <div class="ch prose" data-r><p class="cap">Beyond India</p><p>In 2025 he was the only Indian cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan, working under Kim Jee-woon; one of twenty filmmakers chosen worldwide for the Kyoto Filmmakers Lab; and India’s representative at the VGIK International Film Festival in Moscow, where <em>Searching for the Grandpa</em> received a Special Diploma.</p></div>
-      <div class="ch prose" data-r><p class="cap">Now</p><p>Across features he has worked as cinematographer, screenwriter and production designer — most recently on <em>Academy of Fine Arts</em>, built on a palette of complementary reds and greens. He runs Tetris Studios, making films for brands including OnePlus, BMW, Vivo and Tata Motors, and is developing <em>Manchester</em>, his first feature as writer and director.</p></div>
-      <blockquote data-r>“This journey is not just mine — it belongs to every dreamer who dares to keep going.”</blockquote>
-      <ul class="disc" data-r aria-label="Disciplines"><li>Direction</li><li>Cinematography</li><li>Screenwriting</li><li>Production design</li><li>Painting</li><li>Photography</li></ul>
+      <p class="cap" data-r data-t="about.label">About</p>
+      <h2 id="ab-h" data-r data-t="about.title">A filmmaker who thinks in frames</h2>
+      <p class="lead" data-r data-t="about.lead"></p>
+      <div id="ab-ch"></div>
+      <blockquote data-r data-t="about.quote" data-f="q"></blockquote>
+      <ul class="disc" data-r aria-label="Disciplines" id="disc"></ul>
     </div>
   </div>
 </section>
@@ -323,12 +273,12 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 </style>
 <section class="com sec" id="s-commercial" aria-labelledby="co-h">
   <div class="wrap">
-    <p class="cap sh" data-r>Commercial &amp; brand work</p>
-    <h2 class="t2" id="co-h" data-r>Tetris Studios</h2>
-    <p class="intro" data-r>Arnab’s production company in Kolkata, making advertising films and brand content with the same care for light, texture and composition as the cinema work.</p>
+    <p class="cap sh" data-r data-t="commercial.label">Commercial &amp; brand work</p>
+    <h2 class="t2" id="co-h" data-r data-t="commercial.title">Tetris Studios</h2>
+    <p class="intro" data-r data-t="commercial.intro">Arnab’s production company in Kolkata, making advertising films and brand content with the same care for light, texture and composition as the cinema work.</p>
     <ul class="brands" id="brands" data-r aria-label="Brands"></ul>
     <div class="com-g" id="com-ph"></div>
-    <div class="acts" data-r><a class="tl" href="https://youtu.be/6Twmltjg5Ks" target="_blank" rel="noopener">Puma film ↗</a><a class="tl" href="https://vimeo.com/user220530333" target="_blank" rel="noopener">Tetris Studios on Vimeo ↗</a><a class="tl" href="#contact">Brief a project</a></div>
+    <div class="acts" data-r id="com-links"></div>
   </div>
 </section>
 
@@ -343,11 +293,11 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 @media(max-width:560px){.cs figcaption .cap{display:none}.cs figcaption em{font-size:13px}}
 </style>
 <section class="sec wrap" id="s-frames" aria-labelledby="fr-h" style="border-top:1px solid var(--line)">
-  <p class="cap sh" data-r>A contact sheet</p>
-  <h2 class="t2" id="fr-h" data-r>Frames</h2>
-  <p class="intro" data-r>Stills from the films, 2022 to 2025. Select any frame to see it full screen.</p>
+  <p class="cap sh" data-r data-t="text.frames_label">A contact sheet</p>
+  <h2 class="t2" id="fr-h" data-r data-t="text.frames_title">Frames</h2>
+  <p class="intro" data-r data-t="text.frames_intro">Stills from the films, 2022 to 2025. Select any frame to see it full screen.</p>
   <div class="cs" id="cs"></div>
-  <div class="va"><p class="cap sh" data-r>On set &amp; at festivals</p><p class="intro" data-r>Alongside cinema, Arnab paints, draws and photographs; his portrait painting is known for its realism.</p></div>
+  <div class="va"><p class="cap sh" data-r data-t="text.onset_label">On set &amp; at festivals</p><p class="intro" data-r data-t="text.onset_text">Alongside cinema, Arnab paints, draws and photographs; his portrait painting is known for its realism.</p></div>
   <div class="set" id="set"></div>
 </section>
 
@@ -360,21 +310,21 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 @media(max-width:900px){.jr{grid-template-columns:1fr}.jr-h{position:static}}@media(max-width:560px){.jr li{grid-template-columns:86px minmax(0,1fr)}.jr .k{grid-column:2}}
 </style>
 <section class="sec wrap jr" id="s-journey" aria-labelledby="jr-h">
-  <div class="jr-h"><p class="cap" data-r>Experience &amp; education</p><h2 id="jr-h" data-r>Journey</h2><p data-r>From a Kolkata school to film school, festivals and fellowships across Asia and Europe.</p></div>
+  <div class="jr-h"><p class="cap" data-r data-t="text.journey_label">Experience &amp; education</p><h2 id="jr-h" data-r data-t="text.journey_title">Journey</h2><p data-r data-t="text.journey_text">From a Kolkata school to film school, festivals and fellowships across Asia and Europe.</p></div>
   <ol id="jr"></ol>
 </section>
 
 <!-- ============ PRESS ============ -->
 <style>
 .pr ol{border-top:1px solid var(--line);margin-top:clamp(40px,6vh,60px)}
-.pr a{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,.55fr) 30px;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
-.pr .d{font:400 12px var(--sans);letter-spacing:.08em;color:var(--mute)}.pr .t{font:400 clamp(20px,1.9vw,26px)/1.25 var(--serif)}.pr a:hover .t{font-style:italic}.pr .o{font:400 10.5px/1.7 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}.pr .x{text-align:right;color:var(--mute)}
-@media(max-width:760px){.pr a{grid-template-columns:minmax(0,1fr) 24px;gap:6px 14px}.pr .d,.pr .t,.pr .o{grid-column:1}.pr .x{grid-row:1/4;grid-column:2;align-self:center}}
+.pr li>a{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,.55fr) 30px;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
+.pr .d{font:400 12px var(--sans);letter-spacing:.08em;color:var(--mute)}.pr .t{font:400 clamp(20px,1.9vw,26px)/1.25 var(--serif)}.pr li>a:hover .t{font-style:italic}.pr .o{font:400 10.5px/1.7 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}.pr .x{text-align:right;color:var(--mute)}
+@media(max-width:760px){.pr li>a{grid-template-columns:minmax(0,1fr) 24px;gap:6px 14px}.pr .d,.pr .t,.pr .o{grid-column:1}.pr .x{grid-row:1/4;grid-column:2;align-self:center}}
 </style>
 <section class="sec wrap pr" id="s-press" aria-labelledby="pr-h" style="border-top:1px solid var(--line)">
-  <p class="cap sh" data-r>Press &amp; media</p>
-  <h2 class="t2" id="pr-h" data-r>In print</h2>
-  <p class="intro" data-r>Interviews, announcements and festival listings. For the press kit, write to <a href="mailto:arnablaha.fr@gmail.com" style="border-bottom:1px solid var(--acc)">arnablaha.fr@gmail.com</a>.</p>
+  <p class="cap sh" data-r data-t="text.press_label">Press &amp; media</p>
+  <h2 class="t2" id="pr-h" data-r data-t="text.press_title">In print</h2>
+  <p class="intro" data-r data-t="text.press_intro">Interviews, announcements and festival listings. For the press kit, write to <a href="mailto:arnablaha.fr@gmail.com" style="border-bottom:1px solid var(--acc)">arnablaha.fr@gmail.com</a>.</p>
   <ol id="pr"></ol>
 </section>
 
@@ -394,8 +344,8 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 </style>
 <section class="ct sec" id="s-contact" aria-labelledby="ct-h">
   <div class="wrap">
-    <p class="cap sh" data-r>Contact</p>
-    <h2 id="ct-h" data-r>Let’s make something meaningful.</h2>
+    <p class="cap sh" data-r data-t="text.contact_label">Contact</p>
+    <h2 id="ct-h" data-r data-t="text.contact_title">Let’s make something meaningful.</h2>
     <div class="ct-g">
       <form id="cf" novalidate data-r>
         <p class="cap">The conversation is about</p>
@@ -407,13 +357,7 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
         <p class="f-err" id="f-err" role="alert"></p>
         <div class="f-out" id="f-out" aria-live="polite"></div>
       </form>
-      <div class="cd" data-r style="--d:.1s">
-        <div><p class="cap">Email</p><a class="v" href="mailto:arnablaha.fr@gmail.com">arnablaha.fr@gmail.com</a><button class="cpy" type="button" data-copy="arnablaha.fr@gmail.com">Copy</button></div>
-        <div><p class="cap">Tetris Studios — commercial &amp; production</p><a class="v" href="mailto:tetrisstudios.ts@gmail.com">tetrisstudios.ts@gmail.com</a><button class="cpy" type="button" data-copy="tetrisstudios.ts@gmail.com">Copy</button></div>
-        <div><p class="cap">Telephone</p><a class="v" href="tel:+918981485163">+91 89814 85163</a></div>
-        <div><p class="cap">Based in</p><span class="v">Kolkata, India — available worldwide</span></div>
-        <div style="border:0"><p class="cap">Elsewhere</p><div class="so"><a href="https://www.instagram.com/_filmguy_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.imdb.com/name/nm10125371/" target="_blank" rel="noopener">IMDb</a><a href="https://vimeo.com/user220530333" target="_blank" rel="noopener">Vimeo</a><a href="https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view" target="_blank" rel="noopener">Showreel I</a><a href="https://drive.google.com/file/d/1mWURt9T2iy_7W2Mk5volJfqJdxWApuL/view" target="_blank" rel="noopener">Showreel II</a><a href="https://linktr.ee/arnablaha" target="_blank" rel="noopener">Linktree</a></div></div>
-      </div>
+      <div class="cd" data-r style="--d:.1s" id="cd"></div>
     </div>
   </div>
 </section>
@@ -429,7 +373,7 @@ a.fr:hover .n{font-style:italic}a.fr .n::after{content:" →";font-style:normal;
 <footer class="fo">
   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width=".6"/><text x="20" y="25.6" text-anchor="middle" font-family="Cormorant Garamond, Garamond, Georgia, serif" font-style="italic" font-size="16" fill="currentColor">AL</text></svg>
   <p class="n">Arnab Laha</p>
-  <p class="cap">Filmmaker &nbsp;·&nbsp; Kolkata, India</p>
+  <p class="cap" data-t="text.footer">Filmmaker &nbsp;·&nbsp; Kolkata, India</p>
   <nav aria-label="Footer"><a href="#films">Films</a><a href="#filmography">Filmography</a><a href="#fellowships">Fellowships</a><a href="#about">About</a><a href="#press">Press</a><a href="#contact">Contact</a><a href="#top">Top ↑</a></nav>
   <p class="cap c">© <span id="yr">2026</span> Arnab Laha. All rights reserved.</p>
 </footer>
@@ -481,6 +425,18 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const im=p=>{p=String(p||'').trim();return /^https?:\/\//.test(p)?p:p.replace(/^\/+/,'')};
 const arr=v=>Array.isArray(v)?v.filter(x=>x!==null&&x!==undefined&&x!==''):[];
+const get=(o,p)=>p.split('.').reduce((a,k)=>a==null?a:a[k],o);
+/* simple formatting for editor text: *italic*, **bold**, [label](link), blank line = new paragraph */
+function md(src,inline){
+  if(src==null)return '';
+  let t=String(src).replace(/\r/g,'').trim();const keep=[],tok=x=>{keep.push(x);return '\u0000'+(keep.length-1)+'\u0000'};
+  t=t.replace(/\\([\\`*_{}\[\]()#+\-.!>~|&'"])/g,(m,c)=>tok(esc(c)));
+  const emph=x=>x.replace(/\*\*([^*\n]+?)\*\*/g,'<strong>$1</strong>').replace(/__([^_\n]+?)__/g,'<strong>$1</strong>').replace(/(^|[^\w*])\*([^*\n]+?)\*(?![\w*])/g,'$1<em>$2</em>').replace(/(^|[^\w])_([^_\n]+?)_(?!\w)/g,'$1<em>$2</em>');
+  t=t.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g,(m,label,u)=>{if(!/^(https?:|mailto:|tel:|#)/i.test(u))return m;const ext=/^https?:/i.test(u);return tok(`<a class="il" href="${esc(u)}"${ext?' target="_blank" rel="noopener"':''}>${emph(esc(label))}</a>`)});
+  t=emph(esc(t)).replace(/\u0000(\d+)\u0000/g,(m,i)=>keep[+i]);
+  if(inline)return t.replace(/\n+/g,'<br>');
+  return t.split(/\n{2,}/).map(x=>x.trim()).filter(Boolean).map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('');
+}
 const slugify=t=>String(t).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,'').trim().replace(/[\s_]+/g,'-');
 const when=f=>f.year||f.status||'';
 const TITLE=D.title, hdr=$('#hdr'), film=$('#film'), filmIn=$('#film-in');
@@ -520,15 +476,38 @@ function init(data){
     return `<li data-c="${esc(f.cats.join(' '))}"><${tag} class="fr" ${href}><span class="y">${esc(when(f))}</span><span class="n">${esc(f.title)}${f.alt?`<em>${esc(f.alt)}</em>`:''}</span><span class="r">${esc(f.roles.join(', '))}</span><span class="k">${esc(f.format)}</span></${tag}></li>`}).join('');
   $('#hon').innerHTML=arr(S.honours).map(h=>`<li data-r><span class="y">${esc(h.year)}</span><span class="h">${esc(h.honour)}</span><span class="f">${esc(h.festival)}</span><span class="m">${esc(h.film)}</span></li>`).join('');
   $('#fest').textContent=arr(S.festivals).join(' · ');
-  $('#brands').innerHTML=arr(S.brands).map(b=>`<li>${esc(b)}</li>`).join('');
-  $('#busan-ph').innerHTML=arr(S.busan_photos).filter(o=>o.image).map((o,i)=>photo(o,'fel',i)).join('');
-  $('#moscow-ph').innerHTML=arr(S.moscow_photos).filter(o=>o.image).map((o,i)=>photo(o,'fel',i)).join('');
-  $('#com-ph').innerHTML=arr(S.commercial_photos).filter(o=>o.image).map((o,i)=>photo(o,'com',i)).join('');
-  if(S.portrait)$('#portrait').src=im(S.portrait);
   $('#cs').innerHTML=arr(S.frames).filter(o=>o.image).map((o,i)=>`<figure data-r style="--d:${(i%3)*.08}s"><button class="ph" type="button" data-lb="frames" data-cap="${esc(o.caption)}" aria-label="Open frame${o.caption?' from '+esc(o.caption):''}"><img src="${esc(im(o.image))}" alt="${esc(o.caption?'Frame from '+o.caption:'Film frame')}" loading="lazy" decoding="async"></button>${o.caption?`<figcaption><em>${esc(o.caption)}</em></figcaption>`:''}</figure>`).join('');
   $('#set').innerHTML=arr(S.onset).filter(o=>o.image).map((o,i)=>photo(o,'set',i)).join('');
   $('#jr').innerHTML=arr(S.journey).map(j=>`<li data-r><span class="w">${esc(j.when)}</span><span class="x">${esc(j.text)}</span><span class="k">${esc(j.kind)}</span></li>`).join('');
   $('#pr').innerHTML=arr(S.press).map(p=>`<li data-r><a href="${esc(p.link)}" target="_blank" rel="noopener"><span class="d">${esc(p.date)}</span><span class="t">${esc(p.title)}</span><span class="o">${esc(p.outlet)}</span><span class="x">↗</span></a></li>`).join('');
+  /* texts */
+  $$('[data-t]').forEach(el=>{const v=get(S,el.dataset.t);if(typeof v!=='string'||!v.trim())return;
+    el.innerHTML=el.dataset.f==='q'?'“'+md(v.trim().replace(/^[“"]+|[”"]+$/g,''),1)+'”':md(v,1)});
+  const T=S.text||{};if(T.showreel)$('#reel-l').href=T.showreel;else $('#reel-l').remove();
+  /* fellowships */
+  $('#fe-list').innerHTML=arr(S.fellowships).filter(e=>e.place||e.title).map(e=>{const facts=arr(e.facts).filter(x=>x&&x.value),ph=arr(e.photos).filter(o=>o&&o.image),lin=arr(e.lineage);return `<article class="fe">
+    <div class="fe-p" data-r><b>${md(e.place,1)}</b><p class="cap">${esc(e.when)}</p></div>
+    <div>${e.tag?`<p class="cap tag" data-r>${esc(e.tag)}</p>`:''}<h3 data-r>${md(e.title,1)}</h3>${e.text?`<div class="prose" data-r>${md(e.text)}</div>`:''}
+    ${lin.length?`<ul class="lin" data-r>${lin.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+    ${facts.length?`<dl data-r>${facts.map(x=>`<div><dt class="cap">${esc(x.label)}</dt><dd>${md(x.value,1)}</dd></div>`).join('')}</dl>`:''}
+    ${ph.length?`<div class="fe-g">${ph.map((o,i)=>photo(o,'fel',i)).join('')}</div>`:''}</div></article>`}).join('');
+  /* about */
+  const A=S.about||{};if(A.portrait)$('#portrait').src=im(A.portrait);
+  $('#ab-ch').innerHTML=arr(A.chapters).filter(c=>c.text).map((c,i)=>`<div class="ch prose" data-r>${c.title?`<p class="cap">${esc(c.title)}</p>`:''}${i?md(c.text):md(c.text).replace('<p>','<p class="drop">')}</div>`).join('');
+  $('#disc').innerHTML=arr(A.disciplines).map(d=>`<li>${esc(d)}</li>`).join('');
+  /* commercial */
+  const K=S.commercial||{};
+  $('#brands').innerHTML=arr(K.brands).map(b=>`<li>${esc(b)}</li>`).join('');
+  $('#com-ph').innerHTML=arr(K.photos).filter(o=>o&&o.image).map((o,i)=>photo(o,'com',i)).join('');
+  $('#com-links').innerHTML=arr(K.links).filter(l=>l&&l.url&&l.label).map(l=>{const ext=/^https?:/i.test(l.url);return `<a class="tl" href="${esc(l.url)}"${ext?' target="_blank" rel="noopener"':''}>${esc(l.label)}</a>`}).join('');
+  /* contact */
+  const C=S.contact||{},tel=C.phone?String(C.phone).replace(/[^\d+]/g,''):'';
+  $('#cd').innerHTML=[C.email&&`<div><p class="cap">Email</p><a class="v" href="mailto:${esc(C.email)}">${esc(C.email)}</a><button class="cpy" type="button" data-copy="${esc(C.email)}">Copy</button></div>`,
+    C.business&&`<div><p class="cap">Tetris Studios — commercial &amp; production</p><a class="v" href="mailto:${esc(C.business)}">${esc(C.business)}</a><button class="cpy" type="button" data-copy="${esc(C.business)}">Copy</button></div>`,
+    C.phone&&`<div><p class="cap">Telephone</p><a class="v" href="tel:${esc(tel)}">${esc(C.phone)}</a></div>`,
+    C.based&&`<div><p class="cap">Based in</p><span class="v">${esc(C.based)}</span></div>`,
+    arr(C.links).length&&`<div style="border:0"><p class="cap">Elsewhere</p><div class="so">${arr(C.links).filter(l=>l&&l.url).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||l.url)}</a>`).join('')}</div></div>`].filter(Boolean).join('');
+  if(C.email)$('#mn-c').innerHTML=`${esc(C.email)} &nbsp;·&nbsp; ${esc(T.location||'')}`;
   watch(D);
 }
 const CATS=[['all','All'],['cin','Cinematography'],['dir','Direction'],['scr','Screenwriting'],['pd','Production design'],['com','Commercial'],['intl','International']];
@@ -653,7 +632,7 @@ async function copy(t,b){const o=b.textContent;try{await navigator.clipboard.wri
   const type=(ty.find(b=>b.getAttribute('aria-pressed')==='true')||ty[0]).textContent;
   if(!n||!m||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='Please add your name, a valid email and a few lines about the project.';return}
   err.textContent='';
-  const to=/Advertising|Production/.test(type)?S.business:S.email;
+  const C=S.contact||{},to=/Advertising|Production/.test(type)?(C.business||C.email):C.email;
   const subj=`${type} — ${n}${o?' ('+o+')':''}`,body=`${m}\n\n— ${n}${o?', '+o:''}\n${em}`;
   const href=`mailto:${to}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
   out.innerHTML=`<p>Your note is ready. Your mail app should open with it; if it doesn’t, copy the message and send it to <em>${esc(to)}</em>.</p><a class="btn" href="${esc(href)}">Open in mail</a><button class="btn" type="button" id="f-cp">Copy message</button>`;

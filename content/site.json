@@ -1,6 +1,32 @@
 {
-  "email": "arnablaha.fr@gmail.com",
-  "business": "tetrisstudios.ts@gmail.com",
+  "text": {
+    "roles": "Filmmaker · Director · Cinematographer · Screenwriter",
+    "location": "Kolkata, India",
+    "showreel": "https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view",
+    "statement": "I see cinema as a language of images, silences and human experiences.",
+    "intro": "Arnab Laha is a filmmaker from Kolkata, working across cinematography, direction, screenwriting and production design. Trained at the Satyajit Ray Film & Television Institute, he photographed *The Horse from Heaven*, India’s entry to the 95th Academy Awards. In 2025 he was a cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan and at the Kyoto Filmmakers Lab. He is now developing *Manchester*, his first feature as director.",
+    "films_label": "Selected work",
+    "films_title": "Six films",
+    "filmography_label": "Complete works",
+    "filmography_title": "Filmography",
+    "fellowships_label": "International fellowships",
+    "fellowships_title": "Busan, Kyoto, Moscow",
+    "fellowships_quote": "“From Busan to Moscow to Kyoto — every step taught me something that couldn’t be learned from books.”",
+    "frames_label": "A contact sheet",
+    "frames_title": "Frames",
+    "frames_intro": "Stills from the films, 2022 to 2025. Select any frame to see it full screen.",
+    "onset_label": "On set & at festivals",
+    "onset_text": "Alongside cinema, Arnab paints, draws and photographs; his portrait painting is known for its realism.",
+    "journey_label": "Experience & education",
+    "journey_title": "Journey",
+    "journey_text": "From a Kolkata school to film school, festivals and fellowships across Asia and Europe.",
+    "press_label": "Press & media",
+    "press_title": "In print",
+    "press_intro": "Interviews, announcements and festival listings. For the press kit, write to [arnablaha.fr@gmail.com](mailto:arnablaha.fr@gmail.com).",
+    "contact_label": "Contact",
+    "contact_title": "Let’s make something meaningful.",
+    "footer": "Filmmaker · Kolkata, India"
+  },
   "hero": [
     {
       "image": "img/ds01.webp",
@@ -57,148 +83,13 @@
     "academy-of-fine-arts",
     "ghunn"
   ],
-  "portrait": "img/portrait.webp",
-  "busan_photos": [
-    {
-      "image": "img/ev-biff.webp",
-      "caption": "The 30th Busan International Film Festival"
-    },
-    {
-      "image": "img/ev-kimjeewoon.webp",
-      "caption": "With Kim Jee-woon"
-    },
-    {
-      "image": "img/ev-saranghae-set.webp",
-      "caption": "On the set of Saranghae"
-    },
-    {
-      "image": "img/ev-biff-carpet.webp",
-      "caption": "The red carpet"
-    }
-  ],
-  "moscow_photos": [
-    {
-      "image": "img/ev-vgik-opening.webp",
-      "caption": "Opening ceremony"
-    },
-    {
-      "image": "img/ev-vgik-diploma.webp",
-      "caption": "The Special Diploma"
-    }
-  ],
-  "commercial_photos": [
-    {
-      "image": "img/ev-ad-1.webp",
-      "caption": "On set"
-    },
-    {
-      "image": "img/ev-ad-2.webp",
-      "caption": "Behind the lens"
-    }
-  ],
-  "brands": [
-    "OnePlus",
-    "BMW",
-    "Vivo",
-    "Tata Motors",
-    "Puma",
-    "Khadim’s",
-    "Jewelbox",
-    "Aditya Birla",
-    "Merlin"
-  ],
-  "frames": [
-    {
-      "image": "img/ds01.webp",
-      "caption": "Destiny, 2025"
-    },
-    {
-      "image": "img/gp02.webp",
-      "caption": "Searching for the Grandpa, 2025"
-    },
-    {
-      "image": "img/hf01.webp",
-      "caption": "The Horse from Heaven, 2022"
-    },
-    {
-      "image": "img/af01.webp",
-      "caption": "Academy of Fine Arts, 2025"
-    },
-    {
-      "image": "img/sh01.webp",
-      "caption": "Saranghae, 2025"
-    },
-    {
-      "image": "img/ds03.webp",
-      "caption": "Destiny, 2025"
-    },
-    {
-      "image": "img/gp01.webp",
-      "caption": "Searching for the Grandpa, 2025"
-    },
-    {
-      "image": "img/af02.webp",
-      "caption": "Academy of Fine Arts, 2025"
-    },
-    {
-      "image": "img/gh01.webp",
-      "caption": "Ghunn, 2022"
-    },
-    {
-      "image": "img/gp06.webp",
-      "caption": "Searching for the Grandpa, 2025"
-    },
-    {
-      "image": "img/hf02.webp",
-      "caption": "The Horse from Heaven, 2022"
-    },
-    {
-      "image": "img/ds05.webp",
-      "caption": "Destiny, 2025"
-    },
-    {
-      "image": "img/af05.webp",
-      "caption": "Academy of Fine Arts, 2025"
-    },
-    {
-      "image": "img/sh05.webp",
-      "caption": "Saranghae, 2025"
-    },
-    {
-      "image": "img/gp09.webp",
-      "caption": "Searching for the Grandpa, 2025"
-    },
-    {
-      "image": "img/gh03.webp",
-      "caption": "Ghunn, 2022"
-    },
-    {
-      "image": "img/ds08.webp",
-      "caption": "Destiny, 2025"
-    },
-    {
-      "image": "img/af07.webp",
-      "caption": "Academy of Fine Arts, 2025"
-    }
-  ],
-  "onset": [
-    {
-      "image": "img/ev-saranghae-set.webp",
-      "caption": "On the set of Saranghae, Busan"
-    },
-    {
-      "image": "img/ev-kimjeewoon.webp",
-      "caption": "With Kim Jee-woon, Busan"
-    },
-    {
-      "image": "img/ev-vgik-diploma.webp",
-      "caption": "Special Diploma, VGIK, Moscow"
-    },
-    {
-      "image": "img/ev-ad-2.webp",
-      "caption": "On a commercial set"
-    }
-  ],
+  "manchester": {
+    "label": "In development · Feature film",
+    "title": "Manchester",
+    "byline": "A film by Arnab Laha",
+    "text": "His first feature as writer and director. The film is in development; its story stays with the team until it is ready to speak for itself.",
+    "button": "Producers & partners — write to Arnab"
+  },
   "films": [
     {
       "slug": "manchester",
@@ -623,6 +514,121 @@
       "link": "#commercial"
     }
   ],
+  "fellowships": [
+    {
+      "place": "Busan",
+      "when": "South Korea · September 2025",
+      "tag": "Cinematography fellow",
+      "title": "CHANEL × BIFF Asian Film Academy",
+      "text": "One of 24 fellows chosen from across Asia, and one of eight cinematographers, for the academy held alongside the 30th Busan International Film Festival — and the only Indian cinematography fellow. Under the mentorship of Kim Jee-woon (*A Bittersweet Life*, *I Saw the Devil*, *The Good, the Bad, the Weird*), Arnab photographed the Korean short [Saranghae](#saranghae) with an Iranian director: several languages, cultures and traditions of filmmaking in a single film.",
+      "lineage": [],
+      "facts": [
+        {
+          "label": "Mentor",
+          "value": "Kim Jee-woon"
+        },
+        {
+          "label": "Film",
+          "value": "Saranghae (2025), cinematographer"
+        },
+        {
+          "label": "Institution",
+          "value": "Busan International Film Festival"
+        }
+      ],
+      "photos": [
+        {
+          "image": "img/ev-biff.webp",
+          "caption": "The 30th Busan International Film Festival"
+        },
+        {
+          "image": "img/ev-kimjeewoon.webp",
+          "caption": "With Kim Jee-woon"
+        },
+        {
+          "image": "img/ev-saranghae-set.webp",
+          "caption": "On the set of Saranghae"
+        },
+        {
+          "image": "img/ev-biff-carpet.webp",
+          "caption": "The red carpet"
+        }
+      ]
+    },
+    {
+      "place": "Kyoto",
+      "when": "Japan · 2025",
+      "tag": "Cinematography fellow",
+      "title": "Kyoto Filmmakers Lab",
+      "text": "One of twenty filmmakers selected from thousands of applicants worldwide, and the only cinematographer from India. The residency takes its fellows inside Kyoto’s historic Shochiku studios, where the masters of Japanese cinema shaped their language of composition, rhythm and silence. Arnab’s fellowship project was [IKŌ](#iko).",
+      "lineage": [
+        "Kurosawa",
+        "Ozu",
+        "Mizoguchi",
+        "Naruse",
+        "Kinoshita"
+      ],
+      "facts": [
+        {
+          "label": "Supported by",
+          "value": "Shochiku, Toei, The Japan Foundation and the Agency for Cultural Affairs, Japan"
+        },
+        {
+          "label": "Cohort",
+          "value": "Fourteen countries, from Mozambique to Lithuania"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "place": "Moscow",
+      "when": "Russia · November 2025",
+      "tag": "Special Diploma Prize",
+      "title": "VGIK International Film Festival",
+      "text": "Arnab represented India at the festival of VGIK — the world’s oldest film school, the institution of Tarkovsky, Eisenstein and Kuleshov. [Searching for the Grandpa](#searching-for-the-grandpa), which he wrote and photographed in Kashmir, competed against films from 56 countries and received the Special Diploma Prize.",
+      "lineage": [],
+      "facts": [
+        {
+          "label": "Film",
+          "value": "Searching for the Grandpa (2025)"
+        },
+        {
+          "label": "Institution",
+          "value": "Gerasimov Institute of Cinematography"
+        }
+      ],
+      "photos": [
+        {
+          "image": "img/ev-vgik-opening.webp",
+          "caption": "Opening ceremony"
+        },
+        {
+          "image": "img/ev-vgik-diploma.webp",
+          "caption": "The Special Diploma"
+        }
+      ]
+    },
+    {
+      "place": "Goa",
+      "when": "India · 2023",
+      "tag": "Creative Minds of Tomorrow",
+      "title": "International Film Festival of India",
+      "text": "Selected among the top 75 young creatives at IFFI’s Creative Minds of Tomorrow, recognised for graphic design — the same eye for composition that runs through his painting and production design.",
+      "lineage": [],
+      "facts": [],
+      "photos": []
+    },
+    {
+      "place": "The Academy",
+      "when": "2022 – 23",
+      "tag": "India’s entry · Live Action Short",
+      "title": "95th Academy Awards",
+      "text": "[The Horse from Heaven](#the-horse-from-heaven) won the Indian Competition at the Academy-qualifying Bengaluru International Short Film Festival 2022 and went forward as India’s entry for Best Live Action Short Film. Arnab photographed it as a student at SRFTI.",
+      "lineage": [],
+      "facts": [],
+      "photos": []
+    }
+  ],
   "honours": [
     {
       "year": "2025",
@@ -690,6 +696,175 @@
     "Golden Raven, Russia",
     "Cineteca, Mexico",
     "Italy"
+  ],
+  "about": {
+    "label": "About",
+    "title": "A filmmaker who thinks in frames",
+    "portrait": "img/portrait.webp",
+    "lead": "His work is shaped by realism, memory, sensory detail and photographic restraint — images that carry feeling through silence rather than explanation.",
+    "chapters": [
+      {
+        "title": "The decision",
+        "text": "Arnab decided at thirteen that he would become a cinematographer; the word alone was enough to draw him in. The night *Slumdog Millionaire* took home its Oscars, the decision became an ambition he still works towards: to bring that recognition home to Indian cinema one day."
+      },
+      {
+        "title": "Kolkata",
+        "text": "He studied multimedia and animation at St. Xavier’s College, Kolkata, where he also served on the working committee. Painting, illustration and graphic design came first. His portraits are known for their realism, and that habit of looking closely never left the camera."
+      },
+      {
+        "title": "Film school",
+        "text": "He trained in cinematography at the Satyajit Ray Film & Television Institute. There, with his classmate Maharshi Tuhin Kashyap, he photographed *The Horse from Heaven*, a fable about a man who believes his donkey is the fastest horse in the world. The student film became India’s entry to the 95th Academy Awards."
+      },
+      {
+        "title": "Beyond India",
+        "text": "In 2025 he was the only Indian cinematography fellow at the CHANEL × BIFF Asian Film Academy in Busan, working under Kim Jee-woon; one of twenty filmmakers chosen worldwide for the Kyoto Filmmakers Lab; and India’s representative at the VGIK International Film Festival in Moscow, where *Searching for the Grandpa* received a Special Diploma."
+      },
+      {
+        "title": "Now",
+        "text": "Across features he has worked as cinematographer, screenwriter and production designer — most recently on *Academy of Fine Arts*, built on a palette of complementary reds and greens. He runs Tetris Studios, making films for brands including OnePlus, BMW, Vivo and Tata Motors, and is developing *Manchester*, his first feature as writer and director."
+      }
+    ],
+    "quote": "“This journey is not just mine — it belongs to every dreamer who dares to keep going.”",
+    "disciplines": [
+      "Direction",
+      "Cinematography",
+      "Screenwriting",
+      "Production design",
+      "Painting",
+      "Photography"
+    ]
+  },
+  "commercial": {
+    "label": "Commercial & brand work",
+    "title": "Tetris Studios",
+    "intro": "Arnab’s production company in Kolkata, making advertising films and brand content with the same care for light, texture and composition as the cinema work.",
+    "brands": [
+      "OnePlus",
+      "BMW",
+      "Vivo",
+      "Tata Motors",
+      "Puma",
+      "Khadim’s",
+      "Jewelbox",
+      "Aditya Birla",
+      "Merlin"
+    ],
+    "photos": [
+      {
+        "image": "img/ev-ad-1.webp",
+        "caption": "On set"
+      },
+      {
+        "image": "img/ev-ad-2.webp",
+        "caption": "Behind the lens"
+      }
+    ],
+    "links": [
+      {
+        "label": "Puma film ↗",
+        "url": "https://youtu.be/6Twmltjg5Ks"
+      },
+      {
+        "label": "Tetris Studios on Vimeo ↗",
+        "url": "https://vimeo.com/user220530333"
+      },
+      {
+        "label": "Brief a project",
+        "url": "#contact"
+      }
+    ]
+  },
+  "frames": [
+    {
+      "image": "img/ds01.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/gp02.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/hf01.webp",
+      "caption": "The Horse from Heaven, 2022"
+    },
+    {
+      "image": "img/af01.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/sh01.webp",
+      "caption": "Saranghae, 2025"
+    },
+    {
+      "image": "img/ds03.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/gp01.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/af02.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/gh01.webp",
+      "caption": "Ghunn, 2022"
+    },
+    {
+      "image": "img/gp06.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/hf02.webp",
+      "caption": "The Horse from Heaven, 2022"
+    },
+    {
+      "image": "img/ds05.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/af05.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    },
+    {
+      "image": "img/sh05.webp",
+      "caption": "Saranghae, 2025"
+    },
+    {
+      "image": "img/gp09.webp",
+      "caption": "Searching for the Grandpa, 2025"
+    },
+    {
+      "image": "img/gh03.webp",
+      "caption": "Ghunn, 2022"
+    },
+    {
+      "image": "img/ds08.webp",
+      "caption": "Destiny, 2025"
+    },
+    {
+      "image": "img/af07.webp",
+      "caption": "Academy of Fine Arts, 2025"
+    }
+  ],
+  "onset": [
+    {
+      "image": "img/ev-saranghae-set.webp",
+      "caption": "On the set of Saranghae, Busan"
+    },
+    {
+      "image": "img/ev-kimjeewoon.webp",
+      "caption": "With Kim Jee-woon, Busan"
+    },
+    {
+      "image": "img/ev-vgik-diploma.webp",
+      "caption": "Special Diploma, VGIK, Moscow"
+    },
+    {
+      "image": "img/ev-ad-2.webp",
+      "caption": "On a commercial set"
+    }
   ],
   "journey": [
     {
@@ -808,5 +983,37 @@
       "title": "Arnab Laha — credits as cinematographer, producer and production designer",
       "link": "https://www.imdb.com/name/nm10125371/"
     }
-  ]
+  ],
+  "contact": {
+    "email": "arnablaha.fr@gmail.com",
+    "business": "tetrisstudios.ts@gmail.com",
+    "phone": "+91 89814 85163",
+    "based": "Kolkata, India — available worldwide",
+    "links": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/_filmguy_/"
+      },
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/name/nm10125371/"
+      },
+      {
+        "label": "Vimeo",
+        "url": "https://vimeo.com/user220530333"
+      },
+      {
+        "label": "Showreel I",
+        "url": "https://drive.google.com/file/d/16M2CL7EfpJw-QbqqHAoDn1Adt7PdYZ4/view"
+      },
+      {
+        "label": "Showreel II",
+        "url": "https://drive.google.com/file/d/1mWURt9T2iy_7W2Mk5volJfqJdxWApuL/view"
+      },
+      {
+        "label": "Linktree",
+        "url": "https://linktr.ee/arnablaha"
+      }
+    ]
+  }
 }
